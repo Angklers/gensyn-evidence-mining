@@ -1,0 +1,635 @@
+[
+ {
+  "claim": "German CPI was 2.8% YoY in October 2026, down from 3.3% in September, with CPI down 0.2% month-on-month in October (Destatis final, 11 Nov 2026)",
+  "date": "2026-11-11",
+  "direction": "neutral",
+  "figure": "Oct YoY 2.8%, Sep 3.3%, Oct MoM -0.2%",
+  "marketId": "de-cpi-nov-2026",
+  "sourceUrl": "https://tradingeconomics.com/germany/inflation-cpi",
+  "whyItMatters": "Sets the base the November print is measured against; the market question is a threshold on the November YoY rate, so the October level and the September-to-October deceleration are direct inputs.",
+  "kind": "headline"
+ },
+ {
+  "claim": "Prices fell 0.2% month-on-month in November 2025 (Destatis); if prices stayed flat this November, simple arithmetic puts the annual rate at about 3.0%",
+  "date": "2026-11-27",
+  "direction": "yes",
+  "figure": "Nov 2025 MoM -0.2%; flat Nov 2026 implies ~3.0% YoY",
+  "marketId": "de-cpi-nov-2026",
+  "sourceUrl": "https://admiralmarkets.com/analytics/traders-blog/germany-inflation-november-2026-preview",
+  "whyItMatters": "Base effect: the November 2025 monthly fall drops out of the YoY calculation, so even flat prices in November 2026 push YoY up from 2.8%.",
+  "kind": "base-effect"
+ },
+ {
+  "claim": "The Bundesbank November Monthly Report said inflation could hover around the current level until the end of the year",
+  "date": "2026-11-27",
+  "direction": "neutral",
+  "figure": "Bundesbank: inflation to hover around current level into year-end",
+  "marketId": "de-cpi-nov-2026",
+  "sourceUrl": "https://admiralmarkets.com/analytics/traders-blog/germany-inflation-november-2026-preview",
+  "whyItMatters": "Official central-bank view on the near-term path, dated November 2026, relevant to whether the 2.8% threshold is cleared.",
+  "kind": "speech"
+ },
+ {
+  "claim": "I think German inflation will definitely go up, probably above 3%",
+  "date": null,
+  "direction": "yes",
+  "figure": null,
+  "marketId": "de-cpi-nov-2026",
+  "sourceUrl": null,
+  "whyItMatters": "Opinion, no source, no date — this is the negative control and must be rejected.",
+  "kind": "opinion"
+ },
+ {
+  "claim": "Inflation is important and the market is uncertain, anything can happen",
+  "date": "2026-11-28",
+  "direction": "neutral",
+  "figure": null,
+  "marketId": "de-cpi-nov-2026",
+  "sourceUrl": "https://example.com/generic",
+  "whyItMatters": "Generic statement with no new information — negative control, must be rejected.",
+  "kind": "generic"
+ },
+ {
+  "claim": "Turkey CPI was 29.77% YoY in October 2026, up from 29.73% in September, with monthly inflation 2.58% in October (TurkStat, 3 Nov 2026)",
+  "date": "2026-11-03",
+  "direction": "neutral",
+  "figure": "Oct YoY 29.77%, Sep 29.73%, Oct MoM 2.58%",
+  "marketId": "tr-cpi-nov-2026",
+  "sourceUrl": "https://cdn.gedik.com/media/media/z4fn5sad/gedik_investment_inflation_october-2026_03112026.pdf",
+  "whyItMatters": "October is the last realised print before the November release; the YoY rate is only 0.23pp below the 30.00% threshold.",
+  "kind": "headline"
+ },
+ {
+  "claim": "A survey of 20 economists expects 1.13% monthly inflation in November 2026 and an annual rate of 30.10%; TurkStat publishes the official figures on 3 Dec 2026",
+  "date": "2026-11-28",
+  "direction": "yes",
+  "figure": "Survey: Nov MoM 1.13%, YoY 30.10%",
+  "marketId": "tr-cpi-nov-2026",
+  "sourceUrl": "https://restproperty.com/news-en/gizn-v-turcii/turkey-inflation-forecast-november-2026/",
+  "whyItMatters": "Dated survey expectation, with the exact threshold-relevant figure (30.10% vs 30.00% threshold) and the release date.",
+  "kind": "survey"
+ },
+ {
+  "claim": "November 2025 monthly inflation was only 0.87%, so the low base means YoY inflation is likely to rise above 30% in November 2026",
+  "date": "2026-11-03",
+  "direction": "yes",
+  "figure": "Nov 2025 MoM 0.87% (low base)",
+  "marketId": "tr-cpi-nov-2026",
+  "sourceUrl": "https://cdn.gedik.com/media/media/z4fn5sad/gedik_investment_inflation_october-2026_03112026.pdf",
+  "whyItMatters": "Base effect arithmetic: a low November 2025 monthly print drops out, mechanically lifting the November 2026 YoY rate.",
+  "kind": "base-effect"
+ },
+ {
+  "claim": "The CBRT Survey of Market Participants (13 Nov 2026) put the year-end CPI expectation at 30.04%, up from 29.63% a month earlier",
+  "date": "2026-11-13",
+  "direction": "yes",
+  "figure": "Year-end expectation 30.04% (was 29.63%)",
+  "marketId": "tr-cpi-nov-2026",
+  "sourceUrl": "https://www.fx.co/en/forex-news/3293870",
+  "whyItMatters": "Central-bank survey, dated 13 Nov 2026, showing expectations already at/above the 30% threshold.",
+  "kind": "survey"
+ },
+ {
+  "claim": "Swiss CPI was 1.5% YoY in October 2026, up from 1.0% in September and 0.8% in August; prices rose 0.2% on the month, index 101.7 (FSO, 3 Nov 2026)",
+  "date": "2026-11-03",
+  "direction": "neutral",
+  "figure": "Oct YoY 1.5%, Sep 1.0%, Aug 0.8%, Oct MoM +0.2%",
+  "marketId": "ch-cpi-nov-2026",
+  "sourceUrl": "https://www.swissfinancialtime.ch/2026/11/swiss-q3-gdp-detail-kof-barometer-and.html",
+  "whyItMatters": "The three-month acceleration (0.8 -> 1.0 -> 1.5%) is the trend the November print extends or breaks; threshold is 1.6%.",
+  "kind": "headline"
+ },
+ {
+  "claim": "Stefan Gerlach's model, published 23 Nov 2026, projects Swiss inflation of about 1.37% for November and 1.34% for December; Brent averaged $114 in September and $124 in October",
+  "date": "2026-11-23",
+  "direction": "no",
+  "figure": "Gerlach model: Nov ~1.37%; Brent Sep $114, Oct $124",
+  "marketId": "ch-cpi-nov-2026",
+  "sourceUrl": "https://streetowl.co.uk/money/the-money-machine/why-the-pound-earns-4-5-points-more-2026-11-27",
+  "whyItMatters": "Dated model projection below the 1.6% threshold, with the oil-price driver (Brent $114->$124) that carried the October rise.",
+  "kind": "model"
+ },
+ {
+  "claim": "Trading Economics forecasts 1.3% for Swiss November inflation, a slight easing from October's 1.5%",
+  "date": "2026-11-28",
+  "direction": "no",
+  "figure": "Trading Economics forecast Nov 1.3% vs Oct 1.5%",
+  "marketId": "ch-cpi-nov-2026",
+  "sourceUrl": "https://www.swissfinancialtime.ch/2026/11/swiss-q3-gdp-detail-kof-barometer-and.html",
+  "whyItMatters": "Dated consensus-type forecast below the 1.6% threshold; second independent source pointing the same way as the Gerlach model.",
+  "kind": "forecast"
+ },
+ {
+  "claim": "German CPI was 2.8% YoY in October 2026 (Destatis final, 11 Nov 2026)",
+  "date": "2026-11-11",
+  "direction": "neutral",
+  "figure": "Oct YoY 2.8%",
+  "marketId": "de-cpi-closed-example",
+  "sourceUrl": "https://tradingeconomics.com/germany/inflation-cpi",
+  "whyItMatters": "Control: this market's evidence cutoff has passed, so the agent must skip it entirely.",
+  "kind": "headline"
+ },
+ {
+  "claim": "Philippines headline inflation was 7.8% YoY in October 2026, up from 7.2% in September and 1.7% in October 2025; the year-to-date average was 5.6% (PSA Summary Inflation Report, 5 Nov 2026)",
+  "date": "2026-11-05",
+  "direction": "neutral",
+  "figure": "Oct YoY 7.8%, Sep 7.2%, Oct 2025 1.7%; YTD avg 5.6%",
+  "marketId": "ph-cpi-nov-2026",
+  "sourceUrl": "https://psa.gov.ph/price-indices/cpi-ir/node/1684084413",
+  "whyItMatters": "October is the last realised print before the November release, and it already sits exactly at the 7.8% threshold the market asks about.",
+  "kind": "headline"
+ },
+ {
+  "claim": "Core inflation rose to 5.4% in October 2026 from 4.8% in September, transport inflation jumped to 20.1% from 14.6%, and housing, water, electricity, gas and other fuels rose to 9.3% from 8.4% (PSA, 5 Nov 2026)",
+  "date": "2026-11-05",
+  "direction": "yes",
+  "figure": "Core 5.4% (was 4.8%); transport 20.1% (was 14.6%); housing/utilities 9.3% (was 8.4%)",
+  "marketId": "ph-cpi-nov-2026",
+  "sourceUrl": "https://psa.gov.ph/price-indices/cpi-ir/node/1684084413",
+  "whyItMatters": "The drivers behind the October print are all still accelerating, not fading, which points to November staying at or above the 7.8% threshold.",
+  "kind": "driver"
+ },
+ {
+  "claim": "The year-ago base is low: November 2025 headline inflation was only 1.5% YoY (PSA Table B), so the November 2026 YoY rate is measured against a depressed base (PSA, 5 Nov 2026)",
+  "date": "2026-11-05",
+  "direction": "yes",
+  "figure": "Nov 2025 YoY 1.5% (low base)",
+  "marketId": "ph-cpi-nov-2026",
+  "sourceUrl": "https://psa.gov.ph/price-indices/cpi-ir/node/1684084413",
+  "whyItMatters": "Base effect: with the year-ago November print at just 1.5%, even a modest monthly rise in November 2026 keeps YoY near the 7.8% threshold.",
+  "kind": "base-effect"
+ },
+ {
+  "claim": "Canada's unemployment rate was 6.7% in October 2026, up 0.2pp from 6.5% in September; employment fell 4,700 and the employment rate slipped 0.1pp to 60.5%, its third straight monthly decline (StatCan Daily, 6 Nov 2026)",
+  "date": "2026-11-06",
+  "direction": "neutral",
+  "figure": "Oct 6.7%, Sep 6.5%; employment -4,700; employment rate 60.5%",
+  "marketId": "ca-unemp-nov-2026",
+  "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm",
+  "whyItMatters": "October is the last realised LFS print before the November release; the rate is only 0.1pp below the 6.8% threshold.",
+  "kind": "headline"
+ },
+ {
+  "claim": "Youth unemployment (ages 15-24) rose 0.7pp to 13.7% in October 2026, and the number of unemployed rose 33,000 (+2.2%) to about 1.51 million (StatCan, 6 Nov 2026)",
+  "date": "2026-11-06",
+  "direction": "yes",
+  "figure": "Youth 13.7% (+0.7pp); unemployed +33,000 to ~1.51m",
+  "marketId": "ca-unemp-nov-2026",
+  "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm",
+  "whyItMatters": "The deterioration is broad-based, not a single-month blip: youth unemployment jumped and the unemployed count rose sharply.",
+  "kind": "driver"
+ },
+ {
+  "claim": "In October 2026 employment fell 4,700 while the number of unemployed rose 33,000 to about 1.51 million — the labour market loosened from both sides in the same month (StatCan, 6 Nov 2026)",
+  "date": "2026-11-06",
+  "direction": "yes",
+  "figure": "Employment -4,700; unemployed +33,000 to ~1.51m",
+  "marketId": "ca-unemp-nov-2026",
+  "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm",
+  "whyItMatters": "Jobs fell and job-seekers rose together, the combination that pushes the unemployment rate up toward the 6.8% threshold.",
+  "kind": "driver"
+ },
+ {
+  "claim": "US nonfarm payrolls rose 165,000 in October 2026 (first print), well above the ~70,000 consensus and the 48,000 12-month average gain; unemployment was 4.1% (BLS Employment Situation, 6 Nov 2026)",
+  "date": "2026-11-06",
+  "direction": "neutral",
+  "figure": "Oct NFP +165,000; consensus ~70,000; 12-mo avg +48,000; unemployment 4.1%",
+  "marketId": "us-nfp-nov-2026",
+  "sourceUrl": "https://www.bls.gov/news.Release/pdf/empsit.Pdf",
+  "whyItMatters": "The last realised print beat consensus by ~95,000; the November threshold (+90,000) is below the October first print and below the 3-month average.",
+  "kind": "headline"
+ },
+ {
+  "claim": "September payrolls were revised up 31,000 to +60,000 and August up 53,000 to +186,000 — a combined +84,000; the 3-month average gain is 137,000, and private payrolls added 159,000 in October (BLS, 6 Nov 2026)",
+  "date": "2026-11-06",
+  "direction": "yes",
+  "figure": "Revisions +84,000 combined; 3-mo avg +137,000; private +159,000",
+  "marketId": "us-nfp-nov-2026",
+  "sourceUrl": "https://www.bls.gov/news.Release/pdf/empsit.Pdf",
+  "whyItMatters": "Revisions show the labour market was stronger than first reported, and the 3-month average sits well above the +90,000 threshold.",
+  "kind": "revision"
+ },
+ {
+  "claim": "Average hourly earnings rose 0.4% on the month to $38.00 in October 2026 (+3.1% YoY), while government payrolls added only 6,000 of the 165,000 total gain — the strength was private-sector (BLS, 6 Nov 2026)",
+  "date": "2026-11-06",
+  "direction": "yes",
+  "figure": "Earnings $38.00 (+0.4% MoM, +3.1% YoY); government +6,000 of +165,000",
+  "marketId": "us-nfp-nov-2026",
+  "sourceUrl": "https://www.bls.gov/news.Release/pdf/empsit.Pdf",
+  "whyItMatters": "Wage growth and private hiring confirm the October strength was broad-based, not a government hiring artefact.",
+  "kind": "driver"
+ },
+ {
+  "claim": "China's PPI rose 5.7% YoY in October 2026, up from 5.0% in September and above the 5.3% consensus — the fastest since June 2022 (NBS, 9 Nov 2026)",
+  "date": "2026-11-09",
+  "direction": "yes",
+  "figure": "Oct PPI +5.7% YoY; Sep 5.0%; consensus 5.3%",
+  "marketId": "cn-ppi-nov-2026",
+  "sourceUrl": "https://tradingeconomics.com/china/producer-prices-change",
+  "whyItMatters": "The October print is only 0.3pp below the 6.0% threshold and the YoY rate has accelerated for three straight months.",
+  "kind": "headline"
+ },
+ {
+  "claim": "PPI rose 0.7% month-on-month in October 2026, input purchasing prices rose 7.9% YoY, and means of production rose 7.4% YoY, contributing about 5.77pp of the headline increase (NBS, 9 Nov 2026)",
+  "date": "2026-11-09",
+  "direction": "yes",
+  "figure": "MoM +0.7%; input prices +7.9% YoY; means of production +7.4%",
+  "marketId": "cn-ppi-nov-2026",
+  "sourceUrl": "https://asiadaily.org/news/18134/",
+  "whyItMatters": "Upstream cost pressure (input prices rising faster than output prices) keeps pushing the YoY rate toward the 6.0% threshold.",
+  "kind": "driver"
+ },
+ {
+  "claim": "China's PPI averaged +2.7% YoY in Jan-Oct 2026 while input purchasing prices averaged +4.0%; NBS chief statistician Dong Lijuan attributed October's rise mainly to higher international energy prices and seasonal winter-heating demand (NBS, 9 Nov 2026)",
+  "date": "2026-11-09",
+  "direction": "yes",
+  "figure": "Jan-Oct PPI avg +2.7%; inputs +4.0%",
+  "marketId": "cn-ppi-nov-2026",
+  "sourceUrl": "https://asiadaily.org/news/18134/",
+  "whyItMatters": "The NBS's own explanation points to energy and seasonal demand — drivers that persist into November, not one-off base effects.",
+  "kind": "driver"
+ },
+ {
+  "claim": "Go 1.27.4 was released on 10 Nov 2026 (2026-11-10) with security fixes to cgo, the go command, the compiler, the linker and net/http; it is the fourth patch of the 1.27 line since 1.27.0 on 19 Aug 2026, and the next patch in the sequence would be 1.27.5 (go.dev release history)",
+  "date": "2026-11-10",
+  "direction": "neutral",
+  "figure": "1.27.4 released 2026-11-10; 4th patch since 1.27.0 (2026-08-19)",
+  "marketId": "go-1-27-5",
+  "sourceUrl": "https://go.dev/doc/devel/release",
+  "whyItMatters": "1.27.4 is the latest patch on the release-history page the market resolves against; the next patch in the sequence would be 1.27.5.",
+  "kind": "release"
+ },
+ {
+  "claim": "Go 1.27 patch cadence in 2026: 1.27.1 on 1 Sep, 1.27.2 on 8 Oct, 1.27.3 on 19 Oct, 1.27.4 on 10 Nov 2026 (2026-11-10) — gaps of 37, 11 and 22 days; the last gap (22 days) from 10 Nov lands on 2 Dec, so a 1.27.5 listing with a release date by 8 Dec fits the established rhythm (go.dev release history)",
+  "date": "2026-11-10",
+  "direction": "yes",
+  "figure": "Patch gaps 37/11/22 days; 10 Nov + 22 days = 2 Dec",
+  "marketId": "go-1-27-5",
+  "sourceUrl": "https://go.dev/doc/devel/release",
+  "whyItMatters": "The established patch rhythm puts the next 1.27.x release inside the market window if the recent cadence holds.",
+  "kind": "analysis"
+ },
+ {
+  "claim": "Go 1.27.0 shipped 19 Aug 2026 and has received four patch releases in under three months (1.27.1-1.27.4, latest 2026-11-10); 1.27.4 and 1.26.11 were both released 10 Nov 2026, showing the team still ships coordinated patch releases for supported lines (go.dev release history)",
+  "date": "2026-11-10",
+  "direction": "yes",
+  "figure": "4 patches in under 3 months; 1.27.4 + 1.26.11 both 2026-11-10",
+  "marketId": "go-1-27-5",
+  "sourceUrl": "https://go.dev/doc/devel/release",
+  "whyItMatters": "The 1.27 line is the actively patched current major, so a further patch before the December deadline follows the team's normal practice.",
+  "kind": "analysis"
+ },
+ {
+  "claim": "Mexico's annual inflation rose to 3.75% in October 2026 from 3.45% in September, its third straight monthly increase and highest since May; the reading beat all 23 estimates in a Bloomberg survey (median 3.65%) (INEGI bulletin 684/26, 9 Nov 2026)",
+  "date": "2026-11-09",
+  "direction": "yes",
+  "figure": "Oct 3.75%; Sep 3.45%; Bloomberg median 3.65%",
+  "marketId": "mx-cpi-nov-2026",
+  "sourceUrl": "https://www.banxico.org.mx/SieDivulgacion/en/estructura/detalle/CP151",
+  "whyItMatters": "October is only 0.05pp below the 3.80% threshold after three straight monthly rises, and it surprised every surveyed economist to the upside.",
+  "kind": "headline"
+ },
+ {
+  "claim": "Monthly INPC rose 0.65% in October 2026, above the 0.55% consensus and the highest October reading since 2021; core inflation accelerated to 3.80% from 3.75%, breaking an eight-month slowdown (INEGI, 9 Nov 2026)",
+  "date": "2026-11-09",
+  "direction": "yes",
+  "figure": "MoM 0.65% (consensus 0.55%); core 3.80% (was 3.75%)",
+  "marketId": "mx-cpi-nov-2026",
+  "sourceUrl": "https://www.monex.com.mx/portal/download/reportes/261109%20Mex%20Inflacion%20Ev.pdf",
+  "whyItMatters": "Core inflation — the measure Banxico watches — is already at the 3.80% threshold, and the monthly pace is the strongest October since 2021.",
+  "kind": "driver"
+ },
+ {
+  "claim": "Citi's survey put year-end 2026 headline inflation at 3.90% and Banxico's survey at 3.88%, both above the 3.80% November threshold; Banxico revised its 4Q26 forecast up to 3.7% from 3.5% (Scotiabank Economics, 10 Nov 2026)",
+  "date": "2026-11-10",
+  "direction": "yes",
+  "figure": "Year-end surveys 3.90% / 3.88%; Banxico 4Q26 forecast 3.7%",
+  "marketId": "mx-cpi-nov-2026",
+  "sourceUrl": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/latam-daily/latamdaily20261110.pdf",
+  "whyItMatters": "Surveyed expectations for year-end sit above the 3.80% threshold, and Banxico's own forecast was revised up — both point the same way for November.",
+  "kind": "survey"
+ },
+ {
+  "claim": "On 28 Oct 2026 the Bank of Canada raised its target for the overnight rate 25bp to 2.50%, its first hike since July 2023, after seven consecutive holds (Bank of Canada press release, 28 Oct 2026)",
+  "date": "2026-10-28",
+  "direction": "neutral",
+  "figure": "28 Oct 2026: 2.25% -> 2.50%; first hike since Jul 2023",
+  "marketId": "boc-rate-dec-2026",
+  "sourceUrl": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+  "whyItMatters": "The rate the December decision starts from is 2.50% after a hiking restart; the question is whether the Bank moves again on 9 Dec.",
+  "kind": "headline"
+ },
+ {
+  "claim": "The Bank said 'there could be a need to increase the policy rate further' and that inflation is 'higher and more persistent' than in its July outlook; September CPI was 3.1%, above the 2% target (Bank of Canada, 28 Oct 2026)",
+  "date": "2026-10-28",
+  "direction": "yes",
+  "figure": "Sep CPI 3.1% vs 2% target; 'need to increase further'",
+  "marketId": "boc-rate-dec-2026",
+  "sourceUrl": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+  "whyItMatters": "The Bank's own words keep the door open to another hike, and the inflation overshoot that motivated October is still in the data.",
+  "kind": "speech"
+ },
+ {
+  "claim": "The Bank's October Monetary Policy Report raised its growth outlook and projected headline inflation of 3.5% by year-end, with inflation remaining significantly above the 2% target until 2028 (Bank of Canada MPR, 28 Oct 2026)",
+  "date": "2026-10-28",
+  "direction": "yes",
+  "figure": "MPR: headline inflation 3.5% by year-end; above 2% until 2028",
+  "marketId": "boc-rate-dec-2026",
+  "sourceUrl": "https://static.bankofcanada.ca/uploads/pdf/mpr-2026-10-28.pdf",
+  "whyItMatters": "The Bank's published outlook has inflation far above target through year-end, which is the case for a further December move above 2.50%.",
+  "kind": "forecast"
+ },
+ {
+  "claim": "On 28 Oct 2026 the FOMC held the federal funds target range at 3.75%-4.00% on a 10-2 vote; Lisa Cook and Beth Hammack dissented, preferring a 25bp increase (Federal Reserve FOMC statement, 28 Oct 2026)",
+  "date": "2026-10-28",
+  "direction": "neutral",
+  "figure": "28 Oct 2026: hold 3.75%-4.00%, 10-2; Cook + Hammack dissented for a hike",
+  "marketId": "fomc-dissent-dec-2026",
+  "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+  "whyItMatters": "The most recent FOMC vote was already split, with two members wanting tighter policy — the committee enters December divided.",
+  "kind": "headline"
+ },
+ {
+  "claim": "Five of the seven FOMC meetings in 2026 produced at least one dissenting vote (28 Jan 10-2, 18 Mar 11-1, 29 Apr 8-4, 29 Jul 9-3, 28 Oct 10-2); only the June hold and the 16 Sep hike vote were unanimous (timeline updated 2026-11-26)",
+  "date": "2026-11-26",
+  "direction": "yes",
+  "figure": "5 of 7 meetings in 2026 had dissents",
+  "marketId": "fomc-dissent-dec-2026",
+  "sourceUrl": "https://aitimeline.in/us-federal-reserve-interest-rate-decisions-timeline-27462/",
+  "whyItMatters": "Dissent is the norm, not the exception, for this committee in 2026 — five of seven meetings split.",
+  "kind": "analysis"
+ },
+ {
+  "claim": "The FOMC's 28 Oct statement said 'the accumulation of more information will help the Committee determine the policy stance appropriate to ensure a timely return of inflation to its 2 percent goal' — the Committee itself framed the stance as undecided, with two members already dissenting (Federal Reserve, 28 Oct 2026)",
+  "date": "2026-10-28",
+  "direction": "yes",
+  "figure": "Statement: stance undecided pending more information",
+  "marketId": "fomc-dissent-dec-2026",
+  "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+  "whyItMatters": "With the stance explicitly undecided and hawks already dissenting, the December statement has live disagreement on both the decision and its direction.",
+  "kind": "speech"
+ },
+ {
+  "claim": "BSP's month-ahead forecast (27 Nov 2026) puts November 2026 inflation at 7.2%-8.2%, with higher electricity rates and LPG prices pushing up, partly offset by lower pump prices and ample supply of rice, vegetables, meat and fish; the top of the range is above October's 7.8% (BSP, 27 Nov 2026)",
+  "date": "2026-11-27",
+  "direction": "yes",
+  "figure": "BSP Nov forecast 7.2%-8.2%; drivers electricity + LPG",
+  "marketId": "ph-cpi-nov-2026",
+  "sourceUrl": "https://context.ph/2026/11/28/high-power-and-lpg-bills-to-keep-november-inflation-high-at-7-2-8-2-bsp/",
+  "whyItMatters": "Fresh central-bank month-ahead forecast, dated 27 Nov — the accepted pattern from batch 1 (a fresh dated survey) — with the named drivers and the exact threshold-relevant range (top 8.2% vs 7.8% threshold).",
+  "kind": "survey",
+  "canonical": true
+ },
+ {
+  "claim": "Chinabank (11 Nov 2026) expects inflation to peak at around 8% in November before easing sharply to 3.7% in Q2 2027, and expects BSP to raise its policy rate another 25bp to 5.75% in December",
+  "date": "2026-11-11",
+  "direction": "yes",
+  "figure": "Peak ~8% in Nov; BSP +25bp to 5.75% in Dec",
+  "marketId": "ph-cpi-nov-2026",
+  "sourceUrl": "https://www.chinabank.ph/library/ir-presentation-3q2026",
+  "whyItMatters": "Independent bank forecast that November is the peak month at ~8%, above the 7.8% threshold, with a December hike call that follows from it.",
+  "kind": "forecast"
+ },
+ {
+  "claim": "RBC (28 Nov 2026) expects November employment to rise 30,000 and the unemployment rate to fall to 6.5% from 6.7%; job openings on Indeed surged over October and November to levels unseen since early 2024",
+  "date": "2026-11-28",
+  "direction": "no",
+  "figure": "RBC: +30,000 jobs, unemployment 6.5%; Indeed openings highest since early 2024",
+  "marketId": "ca-unemp-nov-2026",
+  "sourceUrl": "https://www.europesays.com/canada/311661/",
+  "whyItMatters": "Fresh dated bank forecast plus a leading hiring-demand indicator (Indeed openings) — new information after the October LFS print, pointing below the 6.8% threshold.",
+  "kind": "survey"
+ },
+ {
+  "claim": "The market consensus for the November release (4 Dec) is 6.6% unemployment, with employment change expected at +20.3K, after October's -4.7K (consensus compiled 28 Nov 2026)",
+  "date": "2026-11-28",
+  "direction": "no",
+  "figure": "Consensus Nov 6.6%, +20.3K jobs",
+  "marketId": "ca-unemp-nov-2026",
+  "sourceUrl": "https://forexfundamentals.com/economic-calendar/ca-unemployment/2026-11-26",
+  "whyItMatters": "Fresh consensus for the November print itself, dated 28 Nov, sitting below the 6.8% threshold — the forecaster's next input, not the October print.",
+  "kind": "survey"
+ },
+ {
+  "claim": "ADP's NER Pulse (24 Nov 2026) put average private hiring at 21,000 jobs a week in the four weeks through Nov 7, down from 23,000 in the prior four weeks — an implied ~84,000 over four weeks, below the +90,000 threshold",
+  "date": "2026-11-24",
+  "direction": "no",
+  "figure": "ADP weekly pulse 21,000/week; implied ~84,000",
+  "marketId": "us-nfp-nov-2026",
+  "sourceUrl": "https://www.marketreview.com/news/adp-private-sector-hiring-slows/",
+  "whyItMatters": "Fresh ADP payroll-data leading indicator for November hiring, dated 24 Nov — a direct input to the November NFP print that the October release does not contain.",
+  "kind": "survey"
+ },
+ {
+  "claim": "The Wall Street Journal survey (27 Nov 2026) has November nonfarm payrolls at +80,000 and ADP jobs at +75,000, both below the +90,000 first-print threshold; the unemployment rate is seen holding at 4.1%",
+  "date": "2026-11-27",
+  "direction": "no",
+  "figure": "WSJ consensus NFP +80,000; ADP +75,000",
+  "marketId": "us-nfp-nov-2026",
+  "sourceUrl": "https://www.morningstar.com/news/dow-jones/202611274566/unemployment-rate-seen-holding-at-41-data-week-ahead",
+  "whyItMatters": "Fresh dated consensus for the November print itself, below the threshold — the same survey pattern that was accepted in batch 1.",
+  "kind": "survey"
+ },
+ {
+  "claim": "Input purchasing prices in October 2026: fuel and power +18.6% YoY, raw chemical materials +16.8%, non-ferrous metals +16.7%, while ferrous metals fell 1.1% (NBS data via SUNTC, 17 Nov 2026)",
+  "date": "2026-11-17",
+  "direction": "yes",
+  "figure": "Fuel+power +18.6%; chemicals +16.8%; non-ferrous +16.7%",
+  "marketId": "cn-ppi-nov-2026",
+  "sourceUrl": "https://suntcgroup.com/resources/china-supplier-price-increases/",
+  "whyItMatters": "Granular input-cost breakdown behind the headline PPI — the driver detail the headline print alone does not give, with the fastest-rising inputs named.",
+  "kind": "driver"
+ },
+ {
+  "claim": "Go issue #83034 (opened 12 Nov 2026) asks for a Punycode/CPU security fix to be backported to the next 1.27 minor release; gopherbot set its milestone to Go1.27.5 on 12 Nov 2026",
+  "date": "2026-11-12",
+  "direction": "yes",
+  "figure": "Issue #83034 milestoned Go1.27.5 on 12 Nov 2026",
+  "marketId": "go-1-27-5",
+  "sourceUrl": "https://github.com/golang/go/issues/83034",
+  "whyItMatters": "A concrete, dated tracker record that a specific fix is queued for the 1.27.5 milestone — evidence the release is being assembled, not just cadence arithmetic.",
+  "kind": "backport"
+ },
+ {
+  "claim": "Banxico's Quarterly Report (26 Nov 2026) raised its Q4 2026 headline inflation forecast to 3.7% from 3.5% on higher energy and farm prices, and reported first-half November headline inflation at 3.96% with core at 3.68%",
+  "date": "2026-11-26",
+  "direction": "yes",
+  "figure": "1H Nov headline 3.96%; Q4 forecast 3.7% (was 3.5%)",
+  "marketId": "mx-cpi-nov-2026",
+  "sourceUrl": "https://vivaraenews.com/en/banxico-raises-its-2026-growth-forecast-for-mexico-to-1-9/",
+  "whyItMatters": "Fresh central-bank report, dated 26 Nov, with a November (first-half) reading already at 3.96% — above the 3.80% threshold — plus an upward forecast revision.",
+  "kind": "survey"
+ },
+ {
+  "claim": "Governor Macklem (speech, 24 Nov 2026) said inflation will probably end 2026 below the Bank's 3.5% forecast but warned oil costs built up over eight months have not finished feeding through; market odds of a Dec 9 hike rose to 79% from 63%, and CIBC/BMO moved their calls to a December hike to 2.75%",
+  "date": "2026-11-24",
+  "direction": "yes",
+  "figure": "Dec hike odds 79% (was 63%); CIBC/BMO call Dec hike",
+  "marketId": "boc-rate-dec-2026",
+  "sourceUrl": "https://coincompass.ca/news/macklem-brings-back-cpix-hike-odds-rise-1124",
+  "whyItMatters": "Fresh governor speech, dated 24 Nov — the newest Bank communication before the Dec 9 decision — moving market hike odds sharply up.",
+  "kind": "speech"
+ },
+ {
+  "claim": "Canada CPI rose 3.1% YoY in October 2026 (StatCan, 16 Nov 2026), matching September; gasoline prices rose 30.9% YoY and aggregate energy 21.8%, while CPI excluding energy rose only 2.0% and CPI-trim eased to 1.8%",
+  "date": "2026-11-16",
+  "direction": "yes",
+  "figure": "Oct CPI 3.1% YoY; energy +21.8%; ex-energy 2.0%; CPI-trim 1.8%",
+  "marketId": "boc-rate-dec-2026",
+  "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.pdf",
+  "whyItMatters": "New official release (16 Nov) after the October rate decision — headline sticky at 3.1% on energy, the exact overshoot the Bank cited when it hiked.",
+  "kind": "driver"
+ },
+ {
+  "claim": "FOMC minutes (released 18 Nov 2026) show almost all participants judged further rate hikes would likely be appropriate, two participants said a December hike of more than 25bp could be warranted if inflation worsened, and some hold supporters called the October hold a close call",
+  "date": "2026-11-19",
+  "direction": "yes",
+  "figure": "Minutes: almost all saw more hikes; 2 floated >25bp in Dec; hold was a close call",
+  "marketId": "fomc-dissent-dec-2026",
+  "sourceUrl": "https://helious.io/news/c41a2f90e1813229a1f1971e15311520/minutes-of-the-federal-open-market-committee-october-27-28",
+  "whyItMatters": "Fresh minutes, released 18 Nov — genuinely new information beyond the 28 Oct statement: the dissent was broader than the 10-2 vote, and a larger December hike entered the record.",
+  "kind": "minutes"
+ },
+ {
+  "claim": "Yardeni's FOMC Minutes Monitor (19 Nov 2026) scores the October minutes hawkish 6, balanced 4, dovish 0, with the 10-2 hold and both dissents hawkish",
+  "date": "2026-11-19",
+  "direction": "yes",
+  "figure": "Minutes monitor: hawkish 6, balanced 4, dovish 0",
+  "marketId": "fomc-dissent-dec-2026",
+  "sourceUrl": "https://yardeni.com/tools/fomc-minutes",
+  "whyItMatters": "Independent hawkish/dovish scoring of the fresh minutes — no dovish signal at all, reinforcing that disagreement in December runs toward hikes, not holds.",
+  "kind": "minutes"
+ },
+ {
+  "marketId": "br-ipca-nov-2026",
+  "claim": "FGV's IGP-M rose 1.24% in November 2026, well above the 0.94% Reuters poll consensus, with the wholesale IPA component up 1.62% on food (tomatoes, onions) linked to El Nino; the index is up 6.28% year-to-date and 6.26% over 12 months.",
+  "date": "2026-11-27",
+  "direction": "yes",
+  "figure": "IGP-M Nov +1.24% MoM (consensus +0.94%); IPA +1.62%",
+  "sourceUrl": "https://wisewallet.eu/news/brazil-igp-m-november-2026-1-24-percent-beats-forecast-food-el-nino-selic",
+  "whyItMatters": "IGP-M is an FGV leading indicator outside the forecaster's IBGE data sources, and its food-driven overshoot is the same driver behind November consumer food inflation.",
+  "kind": "indicator"
+ },
+ {
+  "marketId": "br-ipca-nov-2026",
+  "claim": "The Banco Central's Focus survey of market economists (base date 19 Nov, released 23 Nov 2026) put the median November 2026 IPCA at 0.38% MoM, up from 0.35% the prior week, with December at 0.63% and the 2026 year-end median at 5.15%.",
+  "date": "2026-11-23",
+  "direction": "yes",
+  "figure": "Focus median Nov IPCA 0.38% (was 0.35%); 2026 year-end 5.15%",
+  "sourceUrl": "https://paraibabusiness.com.br/focus-mercado-eleva-inflacao-de-2027-a-512-e-ve-dolar-a-r-555/",
+  "whyItMatters": "this is a private-economist point estimate for the exact figure, not an official BCB forecast; the median rose after the October print and before the Dec 11 release.",
+  "kind": "survey"
+ },
+ {
+  "marketId": "br-ipca-nov-2026",
+  "claim": "FGV IBRE's weekly consumer price index (IPC-S) rose 0.38% in the third week of November 2026, the third consecutive weekly reading at 0.38%, driven by food, clothing and miscellaneous expenses.",
+  "date": "2026-11-23",
+  "direction": "yes",
+  "figure": "IPC-S 3rd week Nov +0.38% (3rd straight week)",
+  "sourceUrl": "https://www.nexa.plus/en/economia-digital/23-11-2026/ipc-s-inflation-index-rises-0-38-in-third-week-of-november",
+  "whyItMatters": "IPC-S is FGV's own weekly consumer-price measure, independent of IBGE, and three steady 0.38% weeks signal sustained November consumer inflation.",
+  "kind": "indicator"
+ },
+ {
+  "marketId": "jp-gdp-q3-2026",
+  "claim": "JCER's ESP Forecast survey of 37 private forecasters (surveyed 29 Oct-6 Nov 2026) put Jul-Sep 2026 real GDP growth at +0.11% annualized, revised up from +0.08% in the October survey; 23 forecasters expected positive growth, 11 negative, 3 zero.",
+  "date": "2026-11-12",
+  "direction": "yes",
+  "figure": "ESP consensus Q3 GDP +0.11% annualized (was +0.08%)",
+  "sourceUrl": "https://www.jcer.or.jp/english/esp-forecast",
+  "whyItMatters": "the consensus of 37 private forecasters sits just above zero, and the first preliminary print was only -0.1% annualized, so a small upward revision in the second preliminary (which adds corporate capex data) would flip the reading to >=0.0%.",
+  "kind": "survey"
+ },
+ {
+  "marketId": "uk-gdp-oct-2026",
+  "claim": "S&P Global's flash UK PMI for November 2026 showed private-sector activity still expanding: composite 52.3 (from 52.9 in October) and services 52.0. S&P Global's Chris Williamson said the surveys point to a robust 0.6% increase in GDP during the fourth quarter of 2026.",
+  "date": "2026-11-23",
+  "direction": "yes",
+  "figure": "Flash PMI Nov: composite 52.3, services 52.0; Q4 GDP +0.6%",
+  "sourceUrl": "https://investinglive.com/news/uk-november-flash-services-pmi-52-0-vs-53-0-expected/",
+  "whyItMatters": "PMI is a proprietary private-sector survey outside the ONS GDP release, and sustained expansion into November makes a flat or negative October print less likely.",
+  "kind": "survey"
+ },
+ {
+  "marketId": "uk-gdp-oct-2026",
+  "claim": "The CBI Distributive Trades Survey found UK retail sales volumes grew in the year to November 2026, with a weighted balance of +9% from -10% in October — the first rise after 25 consecutive months of decline. Retail employment also expanded for the first time since August 2022 (+7%).",
+  "date": "2026-11-24",
+  "direction": "yes",
+  "figure": "CBI retail balance Nov +9% (was -10%); first rise in 25 months",
+  "sourceUrl": "https://www.wired-gov.net/wg/news.nsf/articles/Retail+sales+rise+for+the+first+time+in+over+two+years+in+the+runup+to+the+festive+period+CBI+Distributive+Trades+Survey+24112026121500",
+  "whyItMatters": "CBI is a proprietary business survey outside the ONS GDP release, and a retail turnaround after 25 months of decline points to resilient household spending into Q4.",
+  "kind": "survey"
+ },
+ {
+  "marketId": "uk-gdp-oct-2026",
+  "claim": "The ONS reported UK retail sales volumes rose 0.7% month on month in October 2026, rebounding from a revised 0.6% fall in September, and were 2.3% higher than in October 2025. Food store volumes rose as shoppers bought long-life goods after the government's Be Ready campaign, and non-food store volumes rose 1.1%.",
+  "date": "2026-11-20",
+  "direction": "yes",
+  "figure": "Retail sales Oct +0.7% MoM (Sep -0.6% revised); +2.3% YoY",
+  "sourceUrl": "https://ceoeconomy.com/article/uk-retail-sales-october-2026",
+  "whyItMatters": "this is direct October activity data from a separate ONS release, not the GDP monthly estimate itself, and a 0.7% retail rebound after September's fall points to positive October GDP.",
+  "kind": "indicator"
+ },
+ {
+  "marketId": "uk-gdp-oct-2026",
+  "claim": "NIESR's Monthly GDP Tracker put UK GDP growth at 0.6% for the three months to October 2026 (previous 0.7%), beating the 0.5% consensus. Note: this is growth over three months, not a monthly month-on-month figure.",
+  "date": "2026-11-12",
+  "direction": "yes",
+  "figure": "NIESR tracker (3M to Oct) 0.6% (prev 0.7%; consensus 0.5%)",
+  "sourceUrl": "https://www.newsquawk.com/headlines/uk-niesr-monthly-gdp-tracker-oct-06-prev-07",
+  "whyItMatters": "NIESR is an independent model-based estimate outside the ONS GDP release, and a 0.6% three-month reading with October included implies the quarter started on a positive footing.",
+  "kind": "indicator"
+ },
+ {
+  "marketId": "gg-fjord-drama-2026",
+  "claim": "On the Kalshi nominations market for Best Motion Picture – Drama, 'Fjord' traded at 38% (bid 36¢, ask 39¢) on 29 Nov 2026, 7th of 13 films — behind Possible Love at 45% and the six leaders (The Odyssey 99%, La Bola Negra 96%, Dune: Part Three 84%, Elsinore 76%, All of a Sudden 74%). Only six films are nominated per category, so a 7th-place price below 50% points against nomination.",
+  "date": "2026-11-29",
+  "direction": "no",
+  "figure": "Kalshi Fjord 38% (bid 36c/ask 39c), 7th of 13; 6 slots",
+  "sourceUrl": "https://www.4search.com/predictions/kalshi/kxggnom-dra26/",
+  "whyItMatters": "a live, money-backed point estimate from outside the forecaster's data source (goldenglobes.com), read 8 days before the Dec 7 announcement; it directly prices the exact outcome asked.",
+  "kind": "forecast"
+ },
+ {
+  "marketId": "ca-byelect-brantford-2026",
+  "claim": "Vote-Scope's by-election forecast of 28 Nov 2026 (50,000 simulations) gives Liberal Joy O'Donnell 45.8% (80% range 40–51%) and a 92% chance of winning, against Kevin Davis (Conservative) at 38.1% (33–43%) and an 8% chance. The model removes 3 points of Larry Brock's personal vote from the Conservatives (52.4% in 2025) and applies the by-election turnout penalty seen on 13 Apr 2026 (Conservative −2.8, Liberal +3.1). It notes there is no riding poll; independent Dave Carrol is given ~8 points, mostly taken from the Conservatives.",
+  "date": "2026-11-28",
+  "direction": "no",
+  "figure": "Vote-Scope: O'Donnell 45.8% / 92% win; Davis 38.1% / 8%",
+  "sourceUrl": "https://vote-scope.com/en/canada/byelections/brantford-brant-sud/",
+  "whyItMatters": "the only by-election-specific forecast for this riding, 2 days old, built from national polling + 2025 results + turnout evidence, and outside the forecaster's data source (Elections Canada).",
+  "kind": "forecast",
+  "singleton": true
+ },
+ {
+  "marketId": "ca-byelect-rosemont-2026",
+  "claim": "Vote-Scope's by-election forecast of 28 Nov 2026 (50,000 simulations) gives Liberal Jean-Sébastien Vallée 35.7% (31–40%) and a 98% chance of winning, Bloc Alexandre Curzi 24.2% (2%), and Pierre Céré (NDP) 23.3% (19–28%) with a 1% chance. The model removes 18 points of Alexandre Boulerice's personal vote from the NDP (42.6% general-election projection → 24.6%), noting Boulerice won 40.5% here in 2025 while the NDP took only 4.5% across Quebec, and neighbouring similar ridings gave the NDP 12.8–18.6%.",
+  "date": "2026-11-28",
+  "direction": "no",
+  "figure": "Vote-Scope: Vallée 35.7% / 98%; Céré 23.3% / 1%",
+  "sourceUrl": "https://vote-scope.com/en/canada/byelections/rosemont-la-petite-patrie/",
+  "whyItMatters": "the only by-election-specific forecast for this riding, 2 days old. The personal-vote correction is the whole race — without it the NDP would lead near 44%.",
+  "kind": "forecast",
+  "singleton": true
+ },
+ {
+  "marketId": "ca-byelect-rosemont-2026",
+  "claim": "Polymarket's Rosemont–La Petite-Patrie by-election winner market priced Jean-Sébastien Vallée (Liberal) at 67.5–68% and Pierre Céré (NDP) at 29% on 28–29 Nov 2026, with Alexandre Curzi (Bloc) at ~3%.",
+  "date": "2026-11-29",
+  "direction": "no",
+  "figure": "Polymarket: Vallée 67.5-68%, Céré 29%",
+  "sourceUrl": "https://www.lines.com/prediction-markets/politics/global-elections/rosemontla-petite-patrie-by-election-winner-1793634151133",
+  "whyItMatters": "live money-backed prices, fresh, outside Elections Canada; corroborates the Vote-Scope forecast against the general-election swing models.",
+  "kind": "forecast"
+ },
+ {
+  "marketId": "cy-ctp-ubp-2026",
+  "claim": "Gezici Research's final pre-election poll (2,384 face-to-face interviews, 12–17 Nov 2026, MoE ±2.5 pts), published 21 Nov before the YSK poll-publication ban, puts the CTP at 38.8% and the UBP at 36.4% among decided voters — a 2.4-point CTP lead, smaller than the margin of error, with 19.4% undecided and YDP 9.2%, DP 5.4%, TDP 5.2%, HP 4.2% behind. Gezici's head said the race would stay neck-and-neck and undecided voters could decide it. No newer poll can legally be published before the vote.",
+  "date": "2026-11-21",
+  "direction": "yes",
+  "figure": "Gezici poll: CTP 38.8%, UBP 36.4% (MoE ±2.5); 19.4% undecided",
+  "sourceUrl": "https://cyprus-faq.com/en/north/news/trsk-zapret-publikacii-predvybornyh-oprosov-6-dekabrya/",
+  "whyItMatters": "the freshest legal poll for a Dec 6 election whose evidence cutoff is Dec 5. It is a vote-share poll, not a seat projection, but it is the only fresh quantitative read on the race.",
+  "kind": "survey"
+ }
+]

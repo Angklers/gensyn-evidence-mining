@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-12-06T15:35:12.775Z",
+  "note": "DRY RUN ONLY. Nothing was sent to Delphi. Payloads follow the raw OpenAPI: multipart with marketAddress, note, links[]. The raw API has no position/outcome fields — direction is stated explicitly in each note (Direction: line). Note cap is the official 8,000 chars. Revised 30 Nov 2026 ~01.15 WIB after batch 3 went 0/5 duplicate: a candidate whose source host IS one of the market's own listed dataSources is high duplicate risk and never drafted (Philippines driver from psa.gov.ph, China PPI from NBS, Go cadence/4-patches from go.dev, BoC statement/MPR from bankofcanada.ca, FOMC statement from federalreserve.gov); proprietary leading indicators ('indicator' kind) get the 7-day fresh treatment like surveys. Wave-3 adds 7 unmined markets (pot spent 0-5.5%): Brazil IPCA, Japan ESRI GDP, UK ONS GDP, Fjord Golden Globes, Brantford + Rosemont by-elections, Northern Cyprus CTP/UBP. Every ready draft is low or medium duplicate risk.",
+  "readySubmissions": 0,
+  "marketsCovered": 0,
+  "meetsPrizeMinimum": false,
+  "gap": "Batches 1-4 already sent live (20 submissions in 8 markets; prize minimum MET on count). This dry run lists only what is still UNSENT. Japan JCER is stale (18 days) — do NOT send yet; re-research 1-2 Dec (FSSC capex) and 4-5 Dec (Reuters second-preliminary poll). Cyprus Gezici is 9 days old (outside the 7-day survey window, but the freshest legal poll — YSK ban) and its lead is inside the MoE; Rosemont NO rests entirely on Vote-Scope's 18-point personal-vote correction while swing models say NDP wins — flag both to Angga before sending. Refresh pots from markets.json and re-check entry-state + limits immediately before the next send.",
+  "skipped": [
+    {
+      "marketId": "ca-unemp-nov-2026",
+      "score": 71,
+      "duplicateRisk": "low",
+      "kind": "survey",
+      "reason": "already sent live — never resend (see out/live-receipts.json)"
+    },
+    {
+      "marketId": "ca-unemp-nov-2026",
+      "score": 71,
+      "duplicateRisk": "low",
+      "kind": "survey",
+      "reason": "FAILED spot-check in batch 2 (+20.3K jobs / Oct -4.7K not on source page) — never send"
+    },
+    {
+      "marketId": "us-nfp-nov-2026",
+      "score": 73,
+      "duplicateRisk": "low",
+      "kind": "survey",
+      "reason": "already sent live — never resend (see out/live-receipts.json)"
+    },
+    {
+      "marketId": "us-nfp-nov-2026",
+      "score": 70,
+      "duplicateRisk": "low",
+      "kind": "survey",
+      "reason": "already sent live — never resend (see out/live-receipts.json)"
+    },
+    {
+      "marketId": "uk-gdp-oct-2026",
+      "score": 69,
+      "duplicateRisk": "low",
+      "kind": "survey",
+      "reason": "already sent live — never resend (see out/live-receipts.json)"
+    },
+    {
+      "marketId": "gg-fjord-drama-2026",
+      "score": 78,
+      "duplicateRisk": "low",
+      "kind": "forecast",
+      "reason": "already sent live — never resend (see out/live-receipts.json)"
+    },
+    {
+      "marketId": "ca-byelect-rosemont-2026",
+      "score": 75,
+      "duplicateRisk": "low",
+      "kind": "forecast",
+      "reason": "already sent live — never resend (see out/live-receipts.json)"
+    }
+  ],
+  "optional": [],
+  "submissions": []
+}

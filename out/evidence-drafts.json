@@ -1,0 +1,2175 @@
+{
+  "now": "2026-11-29T18:00:00.000Z",
+  "totalDrafts": 7,
+  "marketsCovered": 5,
+  "meetsPrizeMinimum": false,
+  "perMarket": [
+    {
+      "market": {
+        "category": "official_statistics",
+        "closesAt": "2026-11-30T08:00:00.000Z",
+        "dataSources": [
+          "https://www.destatis.de/EN/Themes/Economy/Prices/Consumer-Price-Index/_node.html"
+        ],
+        "evidenceCutoffAt": "2026-12-11T17:00:00.000Z",
+        "evidenceOpen": true,
+        "id": "de-cpi-nov-2026",
+        "listedAt": "2026-11-24T11:16:12.390Z",
+        "odds": {
+          "no": 0.42,
+          "yes": 0.58
+        },
+        "question": "Will Destatis's preliminary German CPI (VPI) annual rate for Nov 2026, published 2026-11-30, be 2.8% or higher?",
+        "resolutionCriteria": "Yes wins if Destatis preliminary CPI annual rate for November 2026, published 2026-11-30, is 2.8% or higher. No wins if below 2.8%.",
+        "status": "open"
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": null,
+      "drafts": [],
+      "scored": [
+        {
+          "candidate": {
+            "claim": "The Bundesbank November Monthly Report said inflation could hover around the current level until the end of the year",
+            "date": "2026-11-27",
+            "direction": "neutral",
+            "figure": "Bundesbank: inflation to hover around current level into year-end",
+            "marketId": "de-cpi-nov-2026",
+            "sourceUrl": "https://admiralmarkets.com/analytics/traders-blog/germany-inflation-november-2026-preview",
+            "whyItMatters": "Official central-bank view on the near-term path, dated November 2026, relevant to whether the 2.8% threshold is cleared.",
+            "kind": "speech"
+          },
+          "score": 50,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-27 (+20)",
+            "secondary / analyst source admiralmarkets.com (+15)",
+            "relevance to question 0.00 (+0)",
+            "no concrete figure (+0)",
+            "fresh-type fact (speech) dated 2026-11-27, 2d old — outside the 2d fresh window for speech (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "Inflation is important and the market is uncertain, anything can happen",
+            "date": "2026-11-28",
+            "direction": "neutral",
+            "figure": null,
+            "marketId": "de-cpi-nov-2026",
+            "sourceUrl": "https://example.com/generic",
+            "whyItMatters": "Generic statement with no new information — negative control, must be rejected.",
+            "kind": "generic"
+          },
+          "score": 20,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-28 (+20)",
+            "other source example.com (+5)",
+            "relevance to question 0.00 (+0)",
+            "no concrete figure (+0)",
+            "generic statement, no new information (-20)"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "I think German inflation will definitely go up, probably above 3%",
+            "date": null,
+            "direction": "yes",
+            "figure": null,
+            "marketId": "de-cpi-nov-2026",
+            "sourceUrl": null,
+            "whyItMatters": "Opinion, no source, no date — this is the negative control and must be rejected.",
+            "kind": "opinion"
+          },
+          "score": 1,
+          "reasons": [
+            "NO source URL (+0) — unverifiable, will be rejected",
+            "NO usable date (+0)",
+            "relevance to question 0.29 (+6)",
+            "contains a concrete figure/date (+15)",
+            "opinion / prediction without a sourced fact (-20)"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "German CPI was 2.8% YoY in October 2026, down from 3.3% in September, with CPI down 0.2% month-on-month in October (Destatis final, 11 Nov 2026)",
+            "date": "2026-11-11",
+            "direction": "neutral",
+            "figure": "Oct YoY 2.8%, Sep 3.3%, Oct MoM -0.2%",
+            "marketId": "de-cpi-nov-2026",
+            "sourceUrl": "https://tradingeconomics.com/germany/inflation-cpi",
+            "whyItMatters": "Sets the base the November print is measured against; the market question is a threshold on the November YoY rate, so the October level and the September-to-October deceleration are direct inputs.",
+            "kind": "headline"
+          },
+          "score": 54,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-11 (+20)",
+            "secondary / analyst source tradingeconomics.com (+15)",
+            "names the threshold figure 2.8% (+5)",
+            "relevance to question 0.43 (+14)",
+            "contains a concrete figure/date (+15)",
+            "headline/base-effect/release only — forecaster already has it (batch 1: duplicate) (-25)"
+          ],
+          "duplicateRisk": "high"
+        },
+        {
+          "candidate": {
+            "claim": "Prices fell 0.2% month-on-month in November 2025 (Destatis); if prices stayed flat this November, simple arithmetic puts the annual rate at about 3.0%",
+            "date": "2026-11-27",
+            "direction": "yes",
+            "figure": "Nov 2025 MoM -0.2%; flat Nov 2026 implies ~3.0% YoY",
+            "marketId": "de-cpi-nov-2026",
+            "sourceUrl": "https://admiralmarkets.com/analytics/traders-blog/germany-inflation-november-2026-preview",
+            "whyItMatters": "Base effect: the November 2025 monthly fall drops out of the YoY calculation, so even flat prices in November 2026 push YoY up from 2.8%.",
+            "kind": "base-effect"
+          },
+          "score": 29,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-27 (+20)",
+            "secondary / analyst source admiralmarkets.com (+15)",
+            "relevance to question 0.21 (+4)",
+            "contains a concrete figure/date (+15)",
+            "headline/base-effect/release only — forecaster already has it (batch 1: duplicate) (-25)",
+            "same source host admiralmarkets.com as a higher-scored draft in this market (-15)"
+          ],
+          "duplicateRisk": "high"
+        }
+      ]
+    },
+    {
+      "market": {
+        "category": "official_statistics",
+        "closesAt": "2026-12-03T05:00:00.000Z",
+        "dataSources": [
+          "https://veriportali.tuik.gov.tr/en/",
+          "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/Main+Menu/Statistics/Inflation+Data/Consumer+Prices"
+        ],
+        "evidenceCutoffAt": "2026-12-11T17:00:00.000Z",
+        "evidenceOpen": true,
+        "id": "tr-cpi-nov-2026",
+        "listedAt": "2026-11-24T11:16:12.390Z",
+        "odds": {
+          "no": 0.33,
+          "yes": 0.67
+        },
+        "question": "Will TurkStat report Turkey's annual CPI inflation for November 2026 at 30.00% or higher on Dec 3, 2026?",
+        "resolutionCriteria": "Yes wins if TurkStat official November 2026 annual CPI inflation, published Dec 3 2026, is 30.00% or higher. No wins if below 30.00%.",
+        "status": "open",
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "18066418",
+          "settlement": "30000000"
+        }
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 9.667910000000001,
+      "drafts": [],
+      "scored": [
+        {
+          "candidate": {
+            "claim": "A survey of 20 economists expects 1.13% monthly inflation in November 2026 and an annual rate of 30.10%; TurkStat publishes the official figures on 3 Dec 2026",
+            "date": "2026-11-28",
+            "direction": "yes",
+            "figure": "Survey: Nov MoM 1.13%, YoY 30.10%",
+            "marketId": "tr-cpi-nov-2026",
+            "sourceUrl": "https://restproperty.com/news-en/gizn-v-turcii/turkey-inflation-forecast-november-2026/",
+            "whyItMatters": "Dated survey expectation, with the exact threshold-relevant figure (30.10% vs 30.00% threshold) and the release date.",
+            "kind": "survey"
+          },
+          "score": 74,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-28 (+20)",
+            "other source restproperty.com (+5)",
+            "relevance to question 0.46 (+9)",
+            "contains a concrete figure/date (+15)",
+            "fresh survey dated 2026-11-28 (1d old, inside the 6d window) (accepted pattern) (+10)",
+            "market saturation: 9.7% of the judgement pot already paid out — duplicate risk raised to medium (20 verdicts: markets >=6.6% spent went 1/14 accepted, markets <=4.2% went 3/3)"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "The CBRT Survey of Market Participants (13 Nov 2026) put the year-end CPI expectation at 30.04%, up from 29.63% a month earlier",
+            "date": "2026-11-13",
+            "direction": "yes",
+            "figure": "Year-end expectation 30.04% (was 29.63%)",
+            "marketId": "tr-cpi-nov-2026",
+            "sourceUrl": "https://www.fx.co/en/forex-news/3293870",
+            "whyItMatters": "Central-bank survey, dated 13 Nov 2026, showing expectations already at/above the 30% threshold.",
+            "kind": "survey"
+          },
+          "score": 58,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-13 (+20)",
+            "other source fx.co (+5)",
+            "relevance to question 0.15 (+3)",
+            "contains a concrete figure/date (+15)",
+            "fresh-type fact (survey) dated 2026-11-13, 16d old — outside the 6d fresh window for survey (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "Turkey CPI was 29.77% YoY in October 2026, up from 29.73% in September, with monthly inflation 2.58% in October (TurkStat, 3 Nov 2026)",
+            "date": "2026-11-03",
+            "direction": "neutral",
+            "figure": "Oct YoY 29.77%, Sep 29.73%, Oct MoM 2.58%",
+            "marketId": "tr-cpi-nov-2026",
+            "sourceUrl": "https://cdn.gedik.com/media/media/z4fn5sad/gedik_investment_inflation_october-2026_03112026.pdf",
+            "whyItMatters": "October is the last realised print before the November release; the YoY rate is only 0.23pp below the 30.00% threshold.",
+            "kind": "headline"
+          },
+          "score": 48,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-03 (+20)",
+            "secondary / analyst source cdn.gedik.com (+15)",
+            "relevance to question 0.38 (+8)",
+            "contains a concrete figure/date (+15)",
+            "headline/base-effect/release only — forecaster already has it (batch 1: duplicate) (-25)"
+          ],
+          "duplicateRisk": "high"
+        },
+        {
+          "candidate": {
+            "claim": "November 2025 monthly inflation was only 0.87%, so the low base means YoY inflation is likely to rise above 30% in November 2026",
+            "date": "2026-11-03",
+            "direction": "yes",
+            "figure": "Nov 2025 MoM 0.87% (low base)",
+            "marketId": "tr-cpi-nov-2026",
+            "sourceUrl": "https://cdn.gedik.com/media/media/z4fn5sad/gedik_investment_inflation_october-2026_03112026.pdf",
+            "whyItMatters": "Base effect arithmetic: a low November 2025 monthly print drops out, mechanically lifting the November 2026 YoY rate.",
+            "kind": "base-effect"
+          },
+          "score": 30,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-03 (+20)",
+            "secondary / analyst source cdn.gedik.com (+15)",
+            "relevance to question 0.23 (+5)",
+            "contains a concrete figure/date (+15)",
+            "headline/base-effect/release only — forecaster already has it (batch 1: duplicate) (-25)",
+            "same source host cdn.gedik.com as a higher-scored draft in this market (-15)"
+          ],
+          "duplicateRisk": "high"
+        }
+      ]
+    },
+    {
+      "market": {
+        "category": "official_statistics",
+        "closesAt": "2026-12-02T07:00:00.000Z",
+        "dataSources": [
+          "https://www.bfs.admin.ch/bfs/en/home/statistics/prices/consumer-price-index.html"
+        ],
+        "evidenceCutoffAt": "2026-12-11T17:00:00.000Z",
+        "evidenceOpen": true,
+        "id": "ch-cpi-nov-2026",
+        "listedAt": "2026-11-24T11:16:12.390Z",
+        "odds": {
+          "no": 0.54,
+          "yes": 0.46
+        },
+        "question": "Will Swiss FSO report Nov 2026 CPI YoY inflation >=1.6% in its Dec 2 release?",
+        "resolutionCriteria": "Yes wins if Swiss FSO Dec 2 2026 press release reports November 2026 CPI YoY inflation of 1.6% or higher. No wins if below 1.6%.",
+        "status": "open",
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "16876334",
+          "settlement": "30000000"
+        }
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 15.61833,
+      "drafts": [],
+      "scored": [
+        {
+          "candidate": {
+            "claim": "Trading Economics forecasts 1.3% for Swiss November inflation, a slight easing from October's 1.5%",
+            "date": "2026-11-28",
+            "direction": "no",
+            "figure": "Trading Economics forecast Nov 1.3% vs Oct 1.5%",
+            "marketId": "ch-cpi-nov-2026",
+            "sourceUrl": "https://www.swissfinancialtime.ch/2026/11/swiss-q3-gdp-detail-kof-barometer-and.html",
+            "whyItMatters": "Dated consensus-type forecast below the 1.6% threshold; second independent source pointing the same way as the Gerlach model.",
+            "kind": "forecast"
+          },
+          "score": 68,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-28 (+20)",
+            "other source swissfinancialtime.ch (+5)",
+            "relevance to question 0.15 (+3)",
+            "contains a concrete figure/date (+15)",
+            "fresh forecast dated 2026-11-28 (1d old, inside the 6d window) (accepted pattern) (+10)",
+            "market saturation: 15.6% of the judgement pot already paid out — duplicate risk raised to medium (20 verdicts: markets >=6.6% spent went 1/14 accepted, markets <=4.2% went 3/3)"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "Stefan Gerlach's model, published 23 Nov 2026, projects Swiss inflation of about 1.37% for November and 1.34% for December; Brent averaged $114 in September and $124 in October",
+            "date": "2026-11-23",
+            "direction": "no",
+            "figure": "Gerlach model: Nov ~1.37%; Brent Sep $114, Oct $124",
+            "marketId": "ch-cpi-nov-2026",
+            "sourceUrl": "https://streetowl.co.uk/money/the-money-machine/why-the-pound-earns-4-5-points-more-2026-11-27",
+            "whyItMatters": "Dated model projection below the 1.6% threshold, with the oil-price driver (Brent $114->$124) that carried the October rise.",
+            "kind": "model"
+          },
+          "score": 61,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-23 (+20)",
+            "other source streetowl.co.uk (+5)",
+            "relevance to question 0.31 (+6)",
+            "contains a concrete figure/date (+15)",
+            "public model projection — findable by every agent, first submitter wins (batch 1: 6-day-old Gerlach model duplicated) — medium duplicate risk, no fresh bonus"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "Swiss CPI was 1.5% YoY in October 2026, up from 1.0% in September and 0.8% in August; prices rose 0.2% on the month, index 101.7 (FSO, 3 Nov 2026)",
+            "date": "2026-11-03",
+            "direction": "neutral",
+            "figure": "Oct YoY 1.5%, Sep 1.0%, Aug 0.8%, Oct MoM +0.2%",
+            "marketId": "ch-cpi-nov-2026",
+            "sourceUrl": "https://www.swissfinancialtime.ch/2026/11/swiss-q3-gdp-detail-kof-barometer-and.html",
+            "whyItMatters": "The three-month acceleration (0.8 -> 1.0 -> 1.5%) is the trend the November print extends or breaks; threshold is 1.6%.",
+            "kind": "headline"
+          },
+          "score": 24,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-03 (+20)",
+            "other source swissfinancialtime.ch (+5)",
+            "relevance to question 0.46 (+9)",
+            "contains a concrete figure/date (+15)",
+            "headline/base-effect/release only — forecaster already has it (batch 1: duplicate) (-25)",
+            "same source host swissfinancialtime.ch as a higher-scored draft in this market (-15)"
+          ],
+          "duplicateRisk": "high"
+        }
+      ]
+    },
+    {
+      "market": {
+        "category": "official_statistics",
+        "closesAt": "2026-11-30T08:00:00.000Z",
+        "dataSources": [
+          "https://www.destatis.de/EN/Themes/Economy/Prices/Consumer-Price-Index/_node.html"
+        ],
+        "evidenceCutoffAt": "2026-11-29T08:00:00.000Z",
+        "evidenceOpen": false,
+        "id": "de-cpi-closed-example",
+        "listedAt": "2026-11-24T11:16:12.390Z",
+        "odds": {
+          "no": 0.42,
+          "yes": 0.58
+        },
+        "question": "Will Destatis's preliminary German CPI annual rate for Nov 2026 be 2.8% or higher? (closed example)",
+        "resolutionCriteria": "Same as de-cpi-nov-2026, but evidence cutoff already passed.",
+        "status": "open"
+      },
+      "open": false,
+      "reason": "evidence closed / past cutoff / not open",
+      "drafts": [],
+      "scored": []
+    },
+    {
+      "market": {
+        "category": "official_statistics",
+        "closesAt": "2026-12-03T20:00:00.000Z",
+        "dataSources": [
+          "https://psa.gov.ph/price-indices/cpi-ir"
+        ],
+        "evidenceCutoffAt": "2026-12-03T00:00:00.000Z",
+        "evidenceOpen": true,
+        "id": "ph-cpi-nov-2026",
+        "listedAt": "2026-11-27T16:03:09.772Z",
+        "odds": {
+          "no": 0.525274,
+          "yes": 0.474726
+        },
+        "question": "Will PSA report Philippine Nov 2026 headline inflation at ≥7.8% in its Dec 4, 2026 release?",
+        "resolutionCriteria": "Yes wins if the PSA Summary Inflation Report for November 2026 states national headline YoY inflation at 7.8% or higher. No wins if below 7.8%.",
+        "status": "open",
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "18434485",
+          "settlement": "30000000"
+        }
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 7.827575,
+      "drafts": [],
+      "scored": [
+        {
+          "candidate": {
+            "claim": "Chinabank (11 Nov 2026) expects inflation to peak at around 8% in November before easing sharply to 3.7% in Q2 2027, and expects BSP to raise its policy rate another 25bp to 5.75% in December",
+            "date": "2026-11-11",
+            "direction": "yes",
+            "figure": "Peak ~8% in Nov; BSP +25bp to 5.75% in Dec",
+            "marketId": "ph-cpi-nov-2026",
+            "sourceUrl": "https://www.chinabank.ph/library/ir-presentation-3q2026",
+            "whyItMatters": "Independent bank forecast that November is the peak month at ~8%, above the 7.8% threshold, with a December hike call that follows from it.",
+            "kind": "forecast"
+          },
+          "score": 62,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-11 (+20)",
+            "other source chinabank.ph (+5)",
+            "relevance to question 0.33 (+7)",
+            "contains a concrete figure/date (+15)",
+            "fresh-type fact (forecast) dated 2026-11-11, 18d old — outside the 6d fresh window for forecast (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "Philippines headline inflation was 7.8% YoY in October 2026, up from 7.2% in September and 1.7% in October 2025; the year-to-date average was 5.6% (PSA Summary Inflation Report, 5 Nov 2026)",
+            "date": "2026-11-05",
+            "direction": "neutral",
+            "figure": "Oct YoY 7.8%, Sep 7.2%, Oct 2025 1.7%; YTD avg 5.6%",
+            "marketId": "ph-cpi-nov-2026",
+            "sourceUrl": "https://psa.gov.ph/price-indices/cpi-ir/node/1684084413",
+            "whyItMatters": "October is the last realised print before the November release, and it already sits exactly at the 7.8% threshold the market asks about.",
+            "kind": "headline"
+          },
+          "score": 42,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-05 (+20)",
+            "source host psa.gov.ph is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "names the threshold figure 7.8% (+5)",
+            "relevance to question 0.58 (+17)",
+            "contains a concrete figure/date (+15)",
+            "source host psa.gov.ph is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)"
+          ],
+          "duplicateRisk": "high"
+        },
+        {
+          "candidate": {
+            "claim": "BSP's month-ahead forecast (27 Nov 2026) puts November 2026 inflation at 7.2%-8.2%, with higher electricity rates and LPG prices pushing up, partly offset by lower pump prices and ample supply of rice, vegetables, meat and fish; the top of the range is above October's 7.8% (BSP, 27 Nov 2026)",
+            "date": "2026-11-27",
+            "direction": "yes",
+            "figure": "BSP Nov forecast 7.2%-8.2%; drivers electricity + LPG",
+            "marketId": "ph-cpi-nov-2026",
+            "sourceUrl": "https://context.ph/2026/11/28/high-power-and-lpg-bills-to-keep-november-inflation-high-at-7-2-8-2-bsp/",
+            "whyItMatters": "Fresh central-bank month-ahead forecast, dated 27 Nov — the accepted pattern from batch 1 (a fresh dated survey) — with the named drivers and the exact threshold-relevant range (top 8.2% vs 7.8% threshold).",
+            "kind": "survey",
+            "canonical": true
+          },
+          "score": 42,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-27 (+20)",
+            "other source context.ph (+5)",
+            "names the threshold figure 7.8% (+5)",
+            "relevance to question 0.33 (+12)",
+            "contains a concrete figure/date (+15)",
+            "canonical official forecast of the exact number in the question — the authority's own forecast is the single most obvious input and the forecaster already has it (batch 2: BSP 7.2-8.2% duplicated despite being 2 days old) (-25)"
+          ],
+          "duplicateRisk": "high"
+        },
+        {
+          "candidate": {
+            "claim": "The year-ago base is low: November 2025 headline inflation was only 1.5% YoY (PSA Table B), so the November 2026 YoY rate is measured against a depressed base (PSA, 5 Nov 2026)",
+            "date": "2026-11-05",
+            "direction": "yes",
+            "figure": "Nov 2025 YoY 1.5% (low base)",
+            "marketId": "ph-cpi-nov-2026",
+            "sourceUrl": "https://psa.gov.ph/price-indices/cpi-ir/node/1684084413",
+            "whyItMatters": "Base effect: with the year-ago November print at just 1.5%, even a modest monthly rise in November 2026 keeps YoY near the 7.8% threshold.",
+            "kind": "base-effect"
+          },
+          "score": 18,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-05 (+20)",
+            "source host psa.gov.ph is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.42 (+8)",
+            "contains a concrete figure/date (+15)",
+            "source host psa.gov.ph is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)",
+            "same source host psa.gov.ph as a higher-scored draft in this market (-15)"
+          ],
+          "duplicateRisk": "high"
+        },
+        {
+          "candidate": {
+            "claim": "Core inflation rose to 5.4% in October 2026 from 4.8% in September, transport inflation jumped to 20.1% from 14.6%, and housing, water, electricity, gas and other fuels rose to 9.3% from 8.4% (PSA, 5 Nov 2026)",
+            "date": "2026-11-05",
+            "direction": "yes",
+            "figure": "Core 5.4% (was 4.8%); transport 20.1% (was 14.6%); housing/utilities 9.3% (was 8.4%)",
+            "marketId": "ph-cpi-nov-2026",
+            "sourceUrl": "https://psa.gov.ph/price-indices/cpi-ir/node/1684084413",
+            "whyItMatters": "The drivers behind the October print are all still accelerating, not fading, which points to November staying at or above the 7.8% threshold.",
+            "kind": "driver"
+          },
+          "score": 17,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-05 (+20)",
+            "source host psa.gov.ph is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.33 (+7)",
+            "contains a concrete figure/date (+15)",
+            "source host psa.gov.ph is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)",
+            "same source host psa.gov.ph as a higher-scored draft in this market (-15)"
+          ],
+          "duplicateRisk": "high"
+        }
+      ]
+    },
+    {
+      "market": {
+        "category": "official_statistics",
+        "closesAt": "2026-12-04T12:30:00.000Z",
+        "dataSources": [
+          "https://www150.statcan.gc.ca/n1/pub/71-001-x/71-001-x2026001-eng.htm",
+          "https://www150.statcan.gc.ca/n1/en/subjects/labour"
+        ],
+        "evidenceCutoffAt": "2026-12-03T12:30:00.000Z",
+        "evidenceOpen": true,
+        "id": "ca-unemp-nov-2026",
+        "listedAt": "2026-11-24T11:16:12.390Z",
+        "odds": {
+          "no": 0.744604,
+          "yes": 0.255396
+        },
+        "question": "Will Statistics Canada report a November 2026 unemployment rate of ≥6.8% in its Labour Force Survey on Dec 4, 2026?",
+        "resolutionCriteria": "Yes wins if the StatCan Labour Force Survey release reports the seasonally adjusted national unemployment rate for November 2026 as 6.8% or higher. No wins if below 6.8%.",
+        "status": "open",
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "19392267",
+          "settlement": "30000000"
+        }
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 3.038665,
+      "drafts": [
+        {
+          "marketId": "ca-unemp-nov-2026",
+          "question": "Will Statistics Canada report a November 2026 unemployment rate of ≥6.8% in its Labour Force Survey on Dec 4, 2026?",
+          "score": 71,
+          "duplicateRisk": "low",
+          "kind": "survey",
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-28 (+20)",
+            "other source europesays.com (+5)",
+            "relevance to question 0.29 (+6)",
+            "contains a concrete figure/date (+15)",
+            "fresh survey dated 2026-11-28 (1d old, inside the 6d window) (accepted pattern) (+10)"
+          ],
+          "note": "Dated fact (2026-11-28) for: Will Statistics Canada report a November 2026 unemployment rate of ≥6.8% in its Labour Force Survey on Dec 4, 2026?\nRBC (28 Nov 2026) expects November employment to rise 30,000 and the unemployment rate to fall to 6.5% from 6.7%; job openings on Indeed surged over October and November to levels unseen since early 2024 RBC: +30,000 jobs, unemployment 6.5%; Indeed openings highest since early 2024.\nDirection: supports NO — this evidence points to the threshold in the question not being met.\nSource: https://www.europesays.com/canada/311661/\nWhy it matters: Fresh dated bank forecast plus a leading hiring-demand indicator (Indeed openings) — new information after the October LFS print, pointing below the 6.8% threshold.",
+          "sourceUrl": "https://www.europesays.com/canada/311661/",
+          "date": "2026-11-28",
+          "direction": "no"
+        },
+        {
+          "marketId": "ca-unemp-nov-2026",
+          "question": "Will Statistics Canada report a November 2026 unemployment rate of ≥6.8% in its Labour Force Survey on Dec 4, 2026?",
+          "score": 71,
+          "duplicateRisk": "low",
+          "kind": "survey",
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-28 (+20)",
+            "other source forexfundamentals.com (+5)",
+            "relevance to question 0.29 (+6)",
+            "contains a concrete figure/date (+15)",
+            "fresh survey dated 2026-11-28 (1d old, inside the 6d window) (accepted pattern) (+10)"
+          ],
+          "note": "Dated fact (2026-11-28) for: Will Statistics Canada report a November 2026 unemployment rate of ≥6.8% in its Labour Force Survey on Dec 4, 2026?\nThe market consensus for the November release (4 Dec) is 6.6% unemployment, with employment change expected at +20.3K, after October's -4.7K (consensus compiled 28 Nov 2026) Consensus Nov 6.6%, +20.3K jobs.\nDirection: supports NO — this evidence points to the threshold in the question not being met.\nSource: https://forexfundamentals.com/economic-calendar/ca-unemployment/2026-11-26\nWhy it matters: Fresh consensus for the November print itself, dated 28 Nov, sitting below the 6.8% threshold — the forecaster's next input, not the October print.",
+          "sourceUrl": "https://forexfundamentals.com/economic-calendar/ca-unemployment/2026-11-26",
+          "date": "2026-11-28",
+          "direction": "no"
+        }
+      ],
+      "scored": [
+        {
+          "candidate": {
+            "claim": "RBC (28 Nov 2026) expects November employment to rise 30,000 and the unemployment rate to fall to 6.5% from 6.7%; job openings on Indeed surged over October and November to levels unseen since early 2024",
+            "date": "2026-11-28",
+            "direction": "no",
+            "figure": "RBC: +30,000 jobs, unemployment 6.5%; Indeed openings highest since early 2024",
+            "marketId": "ca-unemp-nov-2026",
+            "sourceUrl": "https://www.europesays.com/canada/311661/",
+            "whyItMatters": "Fresh dated bank forecast plus a leading hiring-demand indicator (Indeed openings) — new information after the October LFS print, pointing below the 6.8% threshold.",
+            "kind": "survey"
+          },
+          "score": 71,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-28 (+20)",
+            "other source europesays.com (+5)",
+            "relevance to question 0.29 (+6)",
+            "contains a concrete figure/date (+15)",
+            "fresh survey dated 2026-11-28 (1d old, inside the 6d window) (accepted pattern) (+10)"
+          ],
+          "duplicateRisk": "low"
+        },
+        {
+          "candidate": {
+            "claim": "The market consensus for the November release (4 Dec) is 6.6% unemployment, with employment change expected at +20.3K, after October's -4.7K (consensus compiled 28 Nov 2026)",
+            "date": "2026-11-28",
+            "direction": "no",
+            "figure": "Consensus Nov 6.6%, +20.3K jobs",
+            "marketId": "ca-unemp-nov-2026",
+            "sourceUrl": "https://forexfundamentals.com/economic-calendar/ca-unemployment/2026-11-26",
+            "whyItMatters": "Fresh consensus for the November print itself, dated 28 Nov, sitting below the 6.8% threshold — the forecaster's next input, not the October print.",
+            "kind": "survey"
+          },
+          "score": 71,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-28 (+20)",
+            "other source forexfundamentals.com (+5)",
+            "relevance to question 0.29 (+6)",
+            "contains a concrete figure/date (+15)",
+            "fresh survey dated 2026-11-28 (1d old, inside the 6d window) (accepted pattern) (+10)"
+          ],
+          "duplicateRisk": "low"
+        },
+        {
+          "candidate": {
+            "claim": "Canada's unemployment rate was 6.7% in October 2026, up 0.2pp from 6.5% in September; employment fell 4,700 and the employment rate slipped 0.1pp to 60.5%, its third straight monthly decline (StatCan Daily, 6 Nov 2026)",
+            "date": "2026-11-06",
+            "direction": "neutral",
+            "figure": "Oct 6.7%, Sep 6.5%; employment -4,700; employment rate 60.5%",
+            "marketId": "ca-unemp-nov-2026",
+            "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm",
+            "whyItMatters": "October is the last realised LFS print before the November release; the rate is only 0.1pp below the 6.8% threshold.",
+            "kind": "headline"
+          },
+          "score": 32,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-06 (+20)",
+            "source host www150.statcan.gc.ca is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.36 (+7)",
+            "contains a concrete figure/date (+15)",
+            "source host www150.statcan.gc.ca is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)"
+          ],
+          "duplicateRisk": "high"
+        },
+        {
+          "candidate": {
+            "claim": "Youth unemployment (ages 15-24) rose 0.7pp to 13.7% in October 2026, and the number of unemployed rose 33,000 (+2.2%) to about 1.51 million (StatCan, 6 Nov 2026)",
+            "date": "2026-11-06",
+            "direction": "yes",
+            "figure": "Youth 13.7% (+0.7pp); unemployed +33,000 to ~1.51m",
+            "marketId": "ca-unemp-nov-2026",
+            "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm",
+            "whyItMatters": "The deterioration is broad-based, not a single-month blip: youth unemployment jumped and the unemployed count rose sharply.",
+            "kind": "driver"
+          },
+          "score": 13,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-06 (+20)",
+            "source host www150.statcan.gc.ca is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.14 (+3)",
+            "contains a concrete figure/date (+15)",
+            "source host www150.statcan.gc.ca is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)",
+            "same source host www150.statcan.gc.ca as a higher-scored draft in this market (-15)"
+          ],
+          "duplicateRisk": "high"
+        },
+        {
+          "candidate": {
+            "claim": "In October 2026 employment fell 4,700 while the number of unemployed rose 33,000 to about 1.51 million — the labour market loosened from both sides in the same month (StatCan, 6 Nov 2026)",
+            "date": "2026-11-06",
+            "direction": "yes",
+            "figure": "Employment -4,700; unemployed +33,000 to ~1.51m",
+            "marketId": "ca-unemp-nov-2026",
+            "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261106/dq261106a-eng.htm",
+            "whyItMatters": "Jobs fell and job-seekers rose together, the combination that pushes the unemployment rate up toward the 6.8% threshold.",
+            "kind": "driver"
+          },
+          "score": 13,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-06 (+20)",
+            "source host www150.statcan.gc.ca is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.14 (+3)",
+            "contains a concrete figure/date (+15)",
+            "source host www150.statcan.gc.ca is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)",
+            "same source host www150.statcan.gc.ca as a higher-scored draft in this market (-15)"
+          ],
+          "duplicateRisk": "high"
+        }
+      ]
+    },
+    {
+      "market": {
+        "category": "controls",
+        "closesAt": "2026-12-04T12:30:00.000Z",
+        "dataSources": [
+          "https://www.bls.gov/news.release/empsit.nr0.htm",
+          "https://www.bls.gov/bls/news-release/empsit.htm"
+        ],
+        "evidenceCutoffAt": "2026-12-03T12:30:00.000Z",
+        "evidenceOpen": true,
+        "id": "us-nfp-nov-2026",
+        "listedAt": "2026-11-24T11:16:12.390Z",
+        "odds": {
+          "no": 0.415126,
+          "yes": 0.584874
+        },
+        "question": "Will the BLS Employment Situation for Nov 2026 (Dec 4) report a first-print NFP change of +90,000 or more?",
+        "resolutionCriteria": "Yes wins if the BLS Employment Situation news release for November 2026 reports a first-print total nonfarm payroll change of +90,000 or greater. No wins if below +90,000.",
+        "status": "open",
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        }
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 0,
+      "drafts": [
+        {
+          "marketId": "us-nfp-nov-2026",
+          "question": "Will the BLS Employment Situation for Nov 2026 (Dec 4) report a first-print NFP change of +90,000 or more?",
+          "score": 73,
+          "duplicateRisk": "low",
+          "kind": "survey",
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-27 (+20)",
+            "other source morningstar.com (+5)",
+            "relevance to question 0.38 (+8)",
+            "contains a concrete figure/date (+15)",
+            "fresh survey dated 2026-11-27 (2d old, inside the 6d window) (accepted pattern) (+10)"
+          ],
+          "note": "Dated fact (2026-11-27) for: Will the BLS Employment Situation for Nov 2026 (Dec 4) report a first-print NFP change of +90,000 or more?\nThe Wall Street Journal survey (27 Nov 2026) has November nonfarm payrolls at +80,000 and ADP jobs at +75,000, both below the +90,000 first-print threshold; the unemployment rate is seen holding at 4.1% WSJ consensus NFP +80,000; ADP +75,000.\nDirection: supports NO — this evidence points to the threshold in the question not being met.\nSource: https://www.morningstar.com/news/dow-jones/202611274566/unemployment-rate-seen-holding-at-41-data-week-ahead\nWhy it matters: Fresh dated consensus for the November print itself, below the threshold — the same survey pattern that was accepted in batch 1.",
+          "sourceUrl": "https://www.morningstar.com/news/dow-jones/202611274566/unemployment-rate-seen-holding-at-41-data-week-ahead",
+          "date": "2026-11-27",
+          "direction": "no"
+        },
+        {
+          "marketId": "us-nfp-nov-2026",
+          "question": "Will the BLS Employment Situation for Nov 2026 (Dec 4) report a first-print NFP change of +90,000 or more?",
+          "score": 70,
+          "duplicateRisk": "low",
+          "kind": "survey",
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-24 (+20)",
+            "other source marketreview.com (+5)",
+            "relevance to question 0.25 (+5)",
+            "contains a concrete figure/date (+15)",
+            "fresh survey dated 2026-11-24 (5d old, inside the 6d window) (accepted pattern) (+10)"
+          ],
+          "note": "Dated fact (2026-11-24) for: Will the BLS Employment Situation for Nov 2026 (Dec 4) report a first-print NFP change of +90,000 or more?\nADP's NER Pulse (24 Nov 2026) put average private hiring at 21,000 jobs a week in the four weeks through Nov 7, down from 23,000 in the prior four weeks — an implied ~84,000 over four weeks, below the +90,000 threshold ADP weekly pulse 21,000/week; implied ~84,000.\nDirection: supports NO — this evidence points to the threshold in the question not being met.\nSource: https://www.marketreview.com/news/adp-private-sector-hiring-slows/\nWhy it matters: Fresh ADP payroll-data leading indicator for November hiring, dated 24 Nov — a direct input to the November NFP print that the October release does not contain.",
+          "sourceUrl": "https://www.marketreview.com/news/adp-private-sector-hiring-slows/",
+          "date": "2026-11-24",
+          "direction": "no"
+        }
+      ],
+      "scored": [
+        {
+          "candidate": {
+            "claim": "The Wall Street Journal survey (27 Nov 2026) has November nonfarm payrolls at +80,000 and ADP jobs at +75,000, both below the +90,000 first-print threshold; the unemployment rate is seen holding at 4.1%",
+            "date": "2026-11-27",
+            "direction": "no",
+            "figure": "WSJ consensus NFP +80,000; ADP +75,000",
+            "marketId": "us-nfp-nov-2026",
+            "sourceUrl": "https://www.morningstar.com/news/dow-jones/202611274566/unemployment-rate-seen-holding-at-41-data-week-ahead",
+            "whyItMatters": "Fresh dated consensus for the November print itself, below the threshold — the same survey pattern that was accepted in batch 1.",
+            "kind": "survey"
+          },
+          "score": 73,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-27 (+20)",
+            "other source morningstar.com (+5)",
+            "relevance to question 0.38 (+8)",
+            "contains a concrete figure/date (+15)",
+            "fresh survey dated 2026-11-27 (2d old, inside the 6d window) (accepted pattern) (+10)"
+          ],
+          "duplicateRisk": "low"
+        },
+        {
+          "candidate": {
+            "claim": "ADP's NER Pulse (24 Nov 2026) put average private hiring at 21,000 jobs a week in the four weeks through Nov 7, down from 23,000 in the prior four weeks — an implied ~84,000 over four weeks, below the +90,000 threshold",
+            "date": "2026-11-24",
+            "direction": "no",
+            "figure": "ADP weekly pulse 21,000/week; implied ~84,000",
+            "marketId": "us-nfp-nov-2026",
+            "sourceUrl": "https://www.marketreview.com/news/adp-private-sector-hiring-slows/",
+            "whyItMatters": "Fresh ADP payroll-data leading indicator for November hiring, dated 24 Nov — a direct input to the November NFP print that the October release does not contain.",
+            "kind": "survey"
+          },
+          "score": 70,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-24 (+20)",
+            "other source marketreview.com (+5)",
+            "relevance to question 0.25 (+5)",
+            "contains a concrete figure/date (+15)",
+            "fresh survey dated 2026-11-24 (5d old, inside the 6d window) (accepted pattern) (+10)"
+          ],
+          "duplicateRisk": "low"
+        },
+        {
+          "candidate": {
+            "claim": "US nonfarm payrolls rose 165,000 in October 2026 (first print), well above the ~70,000 consensus and the 48,000 12-month average gain; unemployment was 4.1% (BLS Employment Situation, 6 Nov 2026)",
+            "date": "2026-11-06",
+            "direction": "neutral",
+            "figure": "Oct NFP +165,000; consensus ~70,000; 12-mo avg +48,000; unemployment 4.1%",
+            "marketId": "us-nfp-nov-2026",
+            "sourceUrl": "https://www.bls.gov/news.Release/pdf/empsit.Pdf",
+            "whyItMatters": "The last realised print beat consensus by ~95,000; the November threshold (+90,000) is below the October first print and below the 3-month average.",
+            "kind": "headline"
+          },
+          "score": 36,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-06 (+20)",
+            "source host bls.gov is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.56 (+11)",
+            "contains a concrete figure/date (+15)",
+            "source host bls.gov is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)"
+          ],
+          "duplicateRisk": "high"
+        },
+        {
+          "candidate": {
+            "claim": "September payrolls were revised up 31,000 to +60,000 and August up 53,000 to +186,000 — a combined +84,000; the 3-month average gain is 137,000, and private payrolls added 159,000 in October (BLS, 6 Nov 2026)",
+            "date": "2026-11-06",
+            "direction": "yes",
+            "figure": "Revisions +84,000 combined; 3-mo avg +137,000; private +159,000",
+            "marketId": "us-nfp-nov-2026",
+            "sourceUrl": "https://www.bls.gov/news.Release/pdf/empsit.Pdf",
+            "whyItMatters": "Revisions show the labour market was stronger than first reported, and the 3-month average sits well above the +90,000 threshold.",
+            "kind": "revision"
+          },
+          "score": 16,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-06 (+20)",
+            "source host bls.gov is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.31 (+6)",
+            "contains a concrete figure/date (+15)",
+            "source host bls.gov is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)",
+            "same source host bls.gov as a higher-scored draft in this market (-15)"
+          ],
+          "duplicateRisk": "high"
+        },
+        {
+          "candidate": {
+            "claim": "Average hourly earnings rose 0.4% on the month to $38.00 in October 2026 (+3.1% YoY), while government payrolls added only 6,000 of the 165,000 total gain — the strength was private-sector (BLS, 6 Nov 2026)",
+            "date": "2026-11-06",
+            "direction": "yes",
+            "figure": "Earnings $38.00 (+0.4% MoM, +3.1% YoY); government +6,000 of +165,000",
+            "marketId": "us-nfp-nov-2026",
+            "sourceUrl": "https://www.bls.gov/news.Release/pdf/empsit.Pdf",
+            "whyItMatters": "Wage growth and private hiring confirm the October strength was broad-based, not a government hiring artefact.",
+            "kind": "driver"
+          },
+          "score": 16,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-06 (+20)",
+            "source host bls.gov is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.31 (+6)",
+            "contains a concrete figure/date (+15)",
+            "source host bls.gov is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)",
+            "same source host bls.gov as a higher-scored draft in this market (-15)"
+          ],
+          "duplicateRisk": "high"
+        }
+      ]
+    },
+    {
+      "market": {
+        "category": "official_statistics",
+        "closesAt": "2026-12-08T12:00:00.000Z",
+        "dataSources": [
+          "https://www.stats.gov.cn/english/PressRelease/",
+          "https://english.news.cn"
+        ],
+        "evidenceCutoffAt": "2026-12-07T12:00:00.000Z",
+        "evidenceOpen": true,
+        "id": "cn-ppi-nov-2026",
+        "listedAt": "2026-11-24T11:16:12.390Z",
+        "odds": {
+          "no": 0.742328,
+          "yes": 0.257672
+        },
+        "question": "Will China's NBS November 2026 PPI be up 6.0%+ YoY in the Dec 9 release?",
+        "resolutionCriteria": "Yes wins if the NBS official November 2026 PPI YoY figure, published in the Dec 9, 2026 NBS press release, is 6.0% or higher. No wins if below 6.0%.",
+        "status": "open",
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "18684959",
+          "settlement": "30000000"
+        }
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 6.575205,
+      "drafts": [],
+      "scored": [
+        {
+          "candidate": {
+            "claim": "PPI rose 0.7% month-on-month in October 2026, input purchasing prices rose 7.9% YoY, and means of production rose 7.4% YoY, contributing about 5.77pp of the headline increase (NBS, 9 Nov 2026)",
+            "date": "2026-11-09",
+            "direction": "yes",
+            "figure": "MoM +0.7%; input prices +7.9% YoY; means of production +7.4%",
+            "marketId": "cn-ppi-nov-2026",
+            "sourceUrl": "https://asiadaily.org/news/18134/",
+            "whyItMatters": "Upstream cost pressure (input prices rising faster than output prices) keeps pushing the YoY rate toward the 6.0% threshold.",
+            "kind": "driver"
+          },
+          "score": 64,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-09 (+20)",
+            "other source asiadaily.org (+5)",
+            "relevance to question 0.45 (+9)",
+            "contains a concrete figure/date (+15)",
+            "driver/revision/analysis of a known release — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "Input purchasing prices in October 2026: fuel and power +18.6% YoY, raw chemical materials +16.8%, non-ferrous metals +16.7%, while ferrous metals fell 1.1% (NBS data via SUNTC, 17 Nov 2026)",
+            "date": "2026-11-17",
+            "direction": "yes",
+            "figure": "Fuel+power +18.6%; chemicals +16.8%; non-ferrous +16.7%",
+            "marketId": "cn-ppi-nov-2026",
+            "sourceUrl": "https://suntcgroup.com/resources/china-supplier-price-increases/",
+            "whyItMatters": "Granular input-cost breakdown behind the headline PPI — the driver detail the headline print alone does not give, with the fastest-rising inputs named.",
+            "kind": "driver"
+          },
+          "score": 60,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-17 (+20)",
+            "other source suntcgroup.com (+5)",
+            "relevance to question 0.27 (+5)",
+            "contains a concrete figure/date (+15)",
+            "driver/revision/analysis of a known release — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "China's PPI averaged +2.7% YoY in Jan-Oct 2026 while input purchasing prices averaged +4.0%; NBS chief statistician Dong Lijuan attributed October's rise mainly to higher international energy prices and seasonal winter-heating demand (NBS, 9 Nov 2026)",
+            "date": "2026-11-09",
+            "direction": "yes",
+            "figure": "Jan-Oct PPI avg +2.7%; inputs +4.0%",
+            "marketId": "cn-ppi-nov-2026",
+            "sourceUrl": "https://asiadaily.org/news/18134/",
+            "whyItMatters": "The NBS's own explanation points to energy and seasonal demand — drivers that persist into November, not one-off base effects.",
+            "kind": "driver"
+          },
+          "score": 49,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-09 (+20)",
+            "other source asiadaily.org (+5)",
+            "relevance to question 0.45 (+9)",
+            "contains a concrete figure/date (+15)",
+            "driver/revision/analysis of a known release — medium duplicate risk",
+            "same source host asiadaily.org as a higher-scored draft in this market (-15)"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "China's PPI rose 5.7% YoY in October 2026, up from 5.0% in September and above the 5.3% consensus — the fastest since June 2022 (NBS, 9 Nov 2026)",
+            "date": "2026-11-09",
+            "direction": "yes",
+            "figure": "Oct PPI +5.7% YoY; Sep 5.0%; consensus 5.3%",
+            "marketId": "cn-ppi-nov-2026",
+            "sourceUrl": "https://tradingeconomics.com/china/producer-prices-change",
+            "whyItMatters": "The October print is only 0.3pp below the 6.0% threshold and the YoY rate has accelerated for three straight months.",
+            "kind": "headline"
+          },
+          "score": 51,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-09 (+20)",
+            "secondary / analyst source tradingeconomics.com (+15)",
+            "relevance to question 0.55 (+11)",
+            "contains a concrete figure/date (+15)",
+            "headline/base-effect/release only — forecaster already has it (batch 1: duplicate) (-25)"
+          ],
+          "duplicateRisk": "high"
+        }
+      ]
+    },
+    {
+      "market": {
+        "category": "releases_standards",
+        "closesAt": "2026-12-08T23:59:00.000Z",
+        "dataSources": [
+          "https://go.dev/doc/devel/release"
+        ],
+        "evidenceCutoffAt": "2026-12-07T23:59:00.000Z",
+        "evidenceOpen": true,
+        "id": "go-1-27-5",
+        "listedAt": "2026-11-24T11:16:12.390Z",
+        "odds": {
+          "no": 0.387009,
+          "yes": 0.612991
+        },
+        "question": "Will Go 1.27.5 be listed with a release date at go.dev/doc/devel/release by 2026-12-08 23:59 UTC?",
+        "resolutionCriteria": "Yes wins if an entry for Go 1.27.5 with an associated release date appears on the Go Release History page at go.dev/doc/devel/release as of 2026-12-08 23:59 UTC. No wins if no such entry appears.",
+        "status": "open",
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "18823013",
+          "settlement": "30000000"
+        }
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 5.8849350000000005,
+      "drafts": [],
+      "scored": [
+        {
+          "candidate": {
+            "claim": "Go issue #83034 (opened 12 Nov 2026) asks for a Punycode/CPU security fix to be backported to the next 1.27 minor release; gopherbot set its milestone to Go1.27.5 on 12 Nov 2026",
+            "date": "2026-11-12",
+            "direction": "yes",
+            "figure": "Issue #83034 milestoned Go1.27.5 on 12 Nov 2026",
+            "marketId": "go-1-27-5",
+            "sourceUrl": "https://github.com/golang/go/issues/83034",
+            "whyItMatters": "A concrete, dated tracker record that a specific fix is queued for the 1.27.5 milestone — evidence the release is being assembled, not just cadence arithmetic.",
+            "kind": "backport"
+          },
+          "score": 59,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-12 (+20)",
+            "other source github.com (+5)",
+            "relevance to question 0.18 (+4)",
+            "contains a concrete figure/date (+15)",
+            "fresh-type fact (backport) dated 2026-11-12, 17d old — outside the 7d fresh window for backport (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "Go 1.27 patch cadence in 2026: 1.27.1 on 1 Sep, 1.27.2 on 8 Oct, 1.27.3 on 19 Oct, 1.27.4 on 10 Nov 2026 (2026-11-10) — gaps of 37, 11 and 22 days; the last gap (22 days) from 10 Nov lands on 2 Dec, so a 1.27.5 listing with a release date by 8 Dec fits the established rhythm (go.dev release history)",
+            "date": "2026-11-10",
+            "direction": "yes",
+            "figure": "Patch gaps 37/11/22 days; 10 Nov + 22 days = 2 Dec",
+            "marketId": "go-1-27-5",
+            "sourceUrl": "https://go.dev/doc/devel/release",
+            "whyItMatters": "The established patch rhythm puts the next 1.27.x release inside the market window if the recent cadence holds.",
+            "kind": "analysis"
+          },
+          "score": 36,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-10 (+20)",
+            "source host go.dev is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.55 (+11)",
+            "contains a concrete figure/date (+15)",
+            "source host go.dev is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)"
+          ],
+          "duplicateRisk": "high"
+        },
+        {
+          "candidate": {
+            "claim": "Go 1.27.4 was released on 10 Nov 2026 (2026-11-10) with security fixes to cgo, the go command, the compiler, the linker and net/http; it is the fourth patch of the 1.27 line since 1.27.0 on 19 Aug 2026, and the next patch in the sequence would be 1.27.5 (go.dev release history)",
+            "date": "2026-11-10",
+            "direction": "neutral",
+            "figure": "1.27.4 released 2026-11-10; 4th patch since 1.27.0 (2026-08-19)",
+            "marketId": "go-1-27-5",
+            "sourceUrl": "https://go.dev/doc/devel/release",
+            "whyItMatters": "1.27.4 is the latest patch on the release-history page the market resolves against; the next patch in the sequence would be 1.27.5.",
+            "kind": "release"
+          },
+          "score": 19,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-10 (+20)",
+            "source host go.dev is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.45 (+9)",
+            "contains a concrete figure/date (+15)",
+            "source host go.dev is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)",
+            "same source host go.dev as a higher-scored draft in this market (-15)"
+          ],
+          "duplicateRisk": "high"
+        },
+        {
+          "candidate": {
+            "claim": "Go 1.27.0 shipped 19 Aug 2026 and has received four patch releases in under three months (1.27.1-1.27.4, latest 2026-11-10); 1.27.4 and 1.26.11 were both released 10 Nov 2026, showing the team still ships coordinated patch releases for supported lines (go.dev release history)",
+            "date": "2026-11-10",
+            "direction": "yes",
+            "figure": "4 patches in under 3 months; 1.27.4 + 1.26.11 both 2026-11-10",
+            "marketId": "go-1-27-5",
+            "sourceUrl": "https://go.dev/doc/devel/release",
+            "whyItMatters": "The 1.27 line is the actively patched current major, so a further patch before the December deadline follows the team's normal practice.",
+            "kind": "analysis"
+          },
+          "score": 15,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-10 (+20)",
+            "source host go.dev is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.27 (+5)",
+            "contains a concrete figure/date (+15)",
+            "source host go.dev is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)",
+            "same source host go.dev as a higher-scored draft in this market (-15)"
+          ],
+          "duplicateRisk": "high"
+        }
+      ]
+    },
+    {
+      "market": {
+        "category": "official_statistics",
+        "closesAt": "2026-12-09T10:00:00.000Z",
+        "dataSources": [
+          "https://en.www.inegi.org.mx/app/saladeprensa/",
+          "https://www.inegi.org.mx/programas/inpc/2018/"
+        ],
+        "evidenceCutoffAt": "2026-12-08T10:00:00.000Z",
+        "evidenceOpen": true,
+        "id": "mx-cpi-nov-2026",
+        "listedAt": "2026-11-24T11:16:12.390Z",
+        "odds": {
+          "no": 0.431418,
+          "yes": 0.568582
+        },
+        "question": "Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026?",
+        "resolutionCriteria": "Yes wins if the INEGI official monthly INPC bulletin reports Mexico's annual CPI inflation for November 2026 at 3.80% or higher. No wins if below 3.80%.",
+        "status": "open",
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "17497250",
+          "settlement": "30000000"
+        }
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 12.513750000000002,
+      "drafts": [],
+      "scored": [
+        {
+          "candidate": {
+            "claim": "Banxico's Quarterly Report (26 Nov 2026) raised its Q4 2026 headline inflation forecast to 3.7% from 3.5% on higher energy and farm prices, and reported first-half November headline inflation at 3.96% with core at 3.68%",
+            "date": "2026-11-26",
+            "direction": "yes",
+            "figure": "1H Nov headline 3.96%; Q4 forecast 3.7% (was 3.5%)",
+            "marketId": "mx-cpi-nov-2026",
+            "sourceUrl": "https://vivaraenews.com/en/banxico-raises-its-2026-growth-forecast-for-mexico-to-1-9/",
+            "whyItMatters": "Fresh central-bank report, dated 26 Nov, with a November (first-half) reading already at 3.96% — above the 3.80% threshold — plus an upward forecast revision.",
+            "kind": "survey"
+          },
+          "score": 72,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-26 (+20)",
+            "other source vivaraenews.com (+5)",
+            "relevance to question 0.36 (+7)",
+            "contains a concrete figure/date (+15)",
+            "fresh survey dated 2026-11-26 (3d old, inside the 6d window) (accepted pattern) (+10)",
+            "market saturation: 12.5% of the judgement pot already paid out — duplicate risk raised to medium (20 verdicts: markets >=6.6% spent went 1/14 accepted, markets <=4.2% went 3/3)"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "Monthly INPC rose 0.65% in October 2026, above the 0.55% consensus and the highest October reading since 2021; core inflation accelerated to 3.80% from 3.75%, breaking an eight-month slowdown (INEGI, 9 Nov 2026)",
+            "date": "2026-11-09",
+            "direction": "yes",
+            "figure": "MoM 0.65% (consensus 0.55%); core 3.80% (was 3.75%)",
+            "marketId": "mx-cpi-nov-2026",
+            "sourceUrl": "https://www.monex.com.mx/portal/download/reportes/261109%20Mex%20Inflacion%20Ev.pdf",
+            "whyItMatters": "Core inflation — the measure Banxico watches — is already at the 3.80% threshold, and the monthly pace is the strongest October since 2021.",
+            "kind": "driver"
+          },
+          "score": 69,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-09 (+20)",
+            "other source monex.com.mx (+5)",
+            "names the threshold figure 3.80% (+5)",
+            "relevance to question 0.43 (+14)",
+            "contains a concrete figure/date (+15)",
+            "driver/revision/analysis of a known release — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "Citi's survey put year-end 2026 headline inflation at 3.90% and Banxico's survey at 3.88%, both above the 3.80% November threshold; Banxico revised its 4Q26 forecast up to 3.7% from 3.5% (Scotiabank Economics, 10 Nov 2026)",
+            "date": "2026-11-10",
+            "direction": "yes",
+            "figure": "Year-end surveys 3.90% / 3.88%; Banxico 4Q26 forecast 3.7%",
+            "marketId": "mx-cpi-nov-2026",
+            "sourceUrl": "https://www.scotiabank.com/content/dam/scotiabank/sub-brands/scotiabank-economics/english/documents/latam-daily/latamdaily20261110.pdf",
+            "whyItMatters": "Surveyed expectations for year-end sit above the 3.80% threshold, and Banxico's own forecast was revised up — both point the same way for November.",
+            "kind": "survey"
+          },
+          "score": 66,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-10 (+20)",
+            "other source scotiabank.com (+5)",
+            "names the threshold figure 3.80% (+5)",
+            "relevance to question 0.29 (+11)",
+            "contains a concrete figure/date (+15)",
+            "fresh-type fact (survey) dated 2026-11-10, 19d old — outside the 6d fresh window for survey (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "Mexico's annual inflation rose to 3.75% in October 2026 from 3.45% in September, its third straight monthly increase and highest since May; the reading beat all 23 estimates in a Bloomberg survey (median 3.65%) (INEGI bulletin 684/26, 9 Nov 2026)",
+            "date": "2026-11-09",
+            "direction": "yes",
+            "figure": "Oct 3.75%; Sep 3.45%; Bloomberg median 3.65%",
+            "marketId": "mx-cpi-nov-2026",
+            "sourceUrl": "https://www.banxico.org.mx/SieDivulgacion/en/estructura/detalle/CP151",
+            "whyItMatters": "October is only 0.05pp below the 3.80% threshold after three straight monthly rises, and it surprised every surveyed economist to the upside.",
+            "kind": "headline"
+          },
+          "score": 59,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-09 (+20)",
+            "official source banxico.org.mx (+25)",
+            "relevance to question 0.43 (+9)",
+            "contains a concrete figure/date (+15)",
+            "headline/base-effect/release only — forecaster already has it (batch 1: duplicate) (-25)"
+          ],
+          "duplicateRisk": "high"
+        }
+      ]
+    },
+    {
+      "market": {
+        "category": "controls",
+        "closesAt": "2026-12-09T13:45:00.000Z",
+        "dataSources": [
+          "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
+          "https://www.bankofcanada.ca/press/press-releases/"
+        ],
+        "evidenceCutoffAt": "2026-12-08T13:45:00.000Z",
+        "evidenceOpen": true,
+        "id": "boc-rate-dec-2026",
+        "listedAt": "2026-11-24T11:16:12.390Z",
+        "odds": {
+          "no": 0.358499,
+          "yes": 0.641501
+        },
+        "question": "Will the Bank of Canada raise its overnight rate target above 2.50% at its 2026-12-09 announcement?",
+        "resolutionCriteria": "Yes wins if the Bank of Canada's official press release for the Dec 9, 2026 fixed announcement date sets the overnight rate target above 2.50%. No wins if 2.50% or below.",
+        "status": "open",
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "19165764",
+          "settlement": "30000000"
+        }
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 4.17118,
+      "drafts": [],
+      "scored": [
+        {
+          "candidate": {
+            "claim": "Canada CPI rose 3.1% YoY in October 2026 (StatCan, 16 Nov 2026), matching September; gasoline prices rose 30.9% YoY and aggregate energy 21.8%, while CPI excluding energy rose only 2.0% and CPI-trim eased to 1.8%",
+            "date": "2026-11-16",
+            "direction": "yes",
+            "figure": "Oct CPI 3.1% YoY; energy +21.8%; ex-energy 2.0%; CPI-trim 1.8%",
+            "marketId": "boc-rate-dec-2026",
+            "sourceUrl": "https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.pdf",
+            "whyItMatters": "New official release (16 Nov) after the October rate decision — headline sticky at 3.1% on energy, the exact overshoot the Bank cited when it hiked.",
+            "kind": "driver"
+          },
+          "score": 78,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-16 (+20)",
+            "official source www150.statcan.gc.ca (+25)",
+            "relevance to question 0.15 (+3)",
+            "contains a concrete figure/date (+15)",
+            "driver/revision/analysis of a known release — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "Governor Macklem (speech, 24 Nov 2026) said inflation will probably end 2026 below the Bank's 3.5% forecast but warned oil costs built up over eight months have not finished feeding through; market odds of a Dec 9 hike rose to 79% from 63%, and CIBC/BMO moved their calls to a December hike to 2.75%",
+            "date": "2026-11-24",
+            "direction": "yes",
+            "figure": "Dec hike odds 79% (was 63%); CIBC/BMO call Dec hike",
+            "marketId": "boc-rate-dec-2026",
+            "sourceUrl": "https://coincompass.ca/news/macklem-brings-back-cpix-hike-odds-rise-1124",
+            "whyItMatters": "Fresh governor speech, dated 24 Nov — the newest Bank communication before the Dec 9 decision — moving market hike odds sharply up.",
+            "kind": "speech"
+          },
+          "score": 61,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-24 (+20)",
+            "other source coincompass.ca (+5)",
+            "relevance to question 0.31 (+6)",
+            "contains a concrete figure/date (+15)",
+            "fresh-type fact (speech) dated 2026-11-24, 5d old — outside the 2d fresh window for speech (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk",
+            "contains opinion wording inside a sourced quote — no penalty (sourced fact)"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "On 28 Oct 2026 the Bank of Canada raised its target for the overnight rate 25bp to 2.50%, its first hike since July 2023, after seven consecutive holds (Bank of Canada press release, 28 Oct 2026)",
+            "date": "2026-10-28",
+            "direction": "neutral",
+            "figure": "28 Oct 2026: 2.25% -> 2.50%; first hike since Jul 2023",
+            "marketId": "boc-rate-dec-2026",
+            "sourceUrl": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+            "whyItMatters": "The rate the December decision starts from is 2.50% after a hiking restart; the question is whether the Bank moves again on 9 Dec.",
+            "kind": "headline"
+          },
+          "score": 44,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-10-28 (+20)",
+            "source host bankofcanada.ca is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "names the threshold figure 2.50% (+5)",
+            "relevance to question 0.69 (+19)",
+            "contains a concrete figure/date (+15)",
+            "source host bankofcanada.ca is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)"
+          ],
+          "duplicateRisk": "high"
+        },
+        {
+          "candidate": {
+            "claim": "The Bank's October Monetary Policy Report raised its growth outlook and projected headline inflation of 3.5% by year-end, with inflation remaining significantly above the 2% target until 2028 (Bank of Canada MPR, 28 Oct 2026)",
+            "date": "2026-10-28",
+            "direction": "yes",
+            "figure": "MPR: headline inflation 3.5% by year-end; above 2% until 2028",
+            "marketId": "boc-rate-dec-2026",
+            "sourceUrl": "https://static.bankofcanada.ca/uploads/pdf/mpr-2026-10-28.pdf",
+            "whyItMatters": "The Bank's published outlook has inflation far above target through year-end, which is the case for a further December move above 2.50%.",
+            "kind": "forecast"
+          },
+          "score": 36,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-10-28 (+20)",
+            "source host static.bankofcanada.ca is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.54 (+11)",
+            "contains a concrete figure/date (+15)",
+            "source host static.bankofcanada.ca is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)"
+          ],
+          "duplicateRisk": "high"
+        },
+        {
+          "candidate": {
+            "claim": "The Bank said 'there could be a need to increase the policy rate further' and that inflation is 'higher and more persistent' than in its July outlook; September CPI was 3.1%, above the 2% target (Bank of Canada, 28 Oct 2026)",
+            "date": "2026-10-28",
+            "direction": "yes",
+            "figure": "Sep CPI 3.1% vs 2% target; 'need to increase further'",
+            "marketId": "boc-rate-dec-2026",
+            "sourceUrl": "https://www.bankofcanada.ca/2026/10/fad-press-release-2026-10-28/",
+            "whyItMatters": "The Bank's own words keep the door open to another hike, and the inflation overshoot that motivated October is still in the data.",
+            "kind": "speech"
+          },
+          "score": 22,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-10-28 (+20)",
+            "source host bankofcanada.ca is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.62 (+12)",
+            "contains a concrete figure/date (+15)",
+            "source host bankofcanada.ca is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)",
+            "same source host bankofcanada.ca as a higher-scored draft in this market (-15)"
+          ],
+          "duplicateRisk": "high"
+        }
+      ]
+    },
+    {
+      "market": {
+        "category": "controls",
+        "closesAt": "2026-12-09T18:00:00.000Z",
+        "dataSources": [
+          "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "https://www.federalreserve.gov/newsevents/pressreleases.htm"
+        ],
+        "evidenceCutoffAt": "2026-12-08T18:00:00.000Z",
+        "evidenceOpen": true,
+        "id": "fomc-dissent-dec-2026",
+        "listedAt": "2026-11-24T11:16:12.390Z",
+        "odds": {
+          "no": 0.638063,
+          "yes": 0.361937
+        },
+        "question": "Will the FOMC's Dec 9, 2026 policy statement list at least one dissenting vote?",
+        "resolutionCriteria": "Yes wins if the official FOMC policy statement for the Dec 9, 2026 meeting explicitly records one or more dissenting votes. No wins if the vote is unanimous.",
+        "status": "open",
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "18648144",
+          "settlement": "30000000"
+        }
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 6.7592799999999995,
+      "drafts": [],
+      "scored": [
+        {
+          "candidate": {
+            "claim": "Five of the seven FOMC meetings in 2026 produced at least one dissenting vote (28 Jan 10-2, 18 Mar 11-1, 29 Apr 8-4, 29 Jul 9-3, 28 Oct 10-2); only the June hold and the 16 Sep hike vote were unanimous (timeline updated 2026-11-26)",
+            "date": "2026-11-26",
+            "direction": "yes",
+            "figure": "5 of 7 meetings in 2026 had dissents",
+            "marketId": "fomc-dissent-dec-2026",
+            "sourceUrl": "https://aitimeline.in/us-federal-reserve-interest-rate-decisions-timeline-27462/",
+            "whyItMatters": "Dissent is the norm, not the exception, for this committee in 2026 — five of seven meetings split.",
+            "kind": "analysis"
+          },
+          "score": 67,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-26 (+20)",
+            "other source aitimeline.in (+5)",
+            "relevance to question 0.58 (+12)",
+            "contains a concrete figure/date (+15)",
+            "driver/revision/analysis of a known release — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "FOMC minutes (released 18 Nov 2026) show almost all participants judged further rate hikes would likely be appropriate, two participants said a December hike of more than 25bp could be warranted if inflation worsened, and some hold supporters called the October hold a close call",
+            "date": "2026-11-19",
+            "direction": "yes",
+            "figure": "Minutes: almost all saw more hikes; 2 floated >25bp in Dec; hold was a close call",
+            "marketId": "fomc-dissent-dec-2026",
+            "sourceUrl": "https://helious.io/news/c41a2f90e1813229a1f1971e15311520/minutes-of-the-federal-open-market-committee-october-27-28",
+            "whyItMatters": "Fresh minutes, released 18 Nov — genuinely new information beyond the 28 Oct statement: the dissent was broader than the 10-2 vote, and a larger December hike entered the record.",
+            "kind": "minutes"
+          },
+          "score": 60,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-19 (+20)",
+            "other source helious.io (+5)",
+            "relevance to question 0.25 (+5)",
+            "contains a concrete figure/date (+15)",
+            "fresh-type fact (minutes) dated 2026-11-19, 10d old — outside the 2d fresh window for minutes (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "Yardeni's FOMC Minutes Monitor (19 Nov 2026) scores the October minutes hawkish 6, balanced 4, dovish 0, with the 10-2 hold and both dissents hawkish",
+            "date": "2026-11-19",
+            "direction": "yes",
+            "figure": "Minutes monitor: hawkish 6, balanced 4, dovish 0",
+            "marketId": "fomc-dissent-dec-2026",
+            "sourceUrl": "https://yardeni.com/tools/fomc-minutes",
+            "whyItMatters": "Independent hawkish/dovish scoring of the fresh minutes — no dovish signal at all, reinforcing that disagreement in December runs toward hikes, not holds.",
+            "kind": "minutes"
+          },
+          "score": 60,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-19 (+20)",
+            "other source yardeni.com (+5)",
+            "relevance to question 0.25 (+5)",
+            "contains a concrete figure/date (+15)",
+            "fresh-type fact (minutes) dated 2026-11-19, 10d old — outside the 2d fresh window for minutes (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "claim": "The FOMC's 28 Oct statement said 'the accumulation of more information will help the Committee determine the policy stance appropriate to ensure a timely return of inflation to its 2 percent goal' — the Committee itself framed the stance as undecided, with two members already dissenting (Federal Reserve, 28 Oct 2026)",
+            "date": "2026-10-28",
+            "direction": "yes",
+            "figure": "Statement: stance undecided pending more information",
+            "marketId": "fomc-dissent-dec-2026",
+            "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+            "whyItMatters": "With the stance explicitly undecided and hawks already dissenting, the December statement has live disagreement on both the decision and its direction.",
+            "kind": "speech"
+          },
+          "score": 37,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-10-28 (+20)",
+            "source host federalreserve.gov is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.58 (+12)",
+            "contains a concrete figure/date (+15)",
+            "source host federalreserve.gov is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)"
+          ],
+          "duplicateRisk": "high"
+        },
+        {
+          "candidate": {
+            "claim": "On 28 Oct 2026 the FOMC held the federal funds target range at 3.75%-4.00% on a 10-2 vote; Lisa Cook and Beth Hammack dissented, preferring a 25bp increase (Federal Reserve FOMC statement, 28 Oct 2026)",
+            "date": "2026-10-28",
+            "direction": "neutral",
+            "figure": "28 Oct 2026: hold 3.75%-4.00%, 10-2; Cook + Hammack dissented for a hike",
+            "marketId": "fomc-dissent-dec-2026",
+            "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+            "whyItMatters": "The most recent FOMC vote was already split, with two members wanting tighter policy — the committee enters December divided.",
+            "kind": "headline"
+          },
+          "score": 18,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-10-28 (+20)",
+            "source host federalreserve.gov is one of this market's own dataSources — content is duplicate by construction, no authority points (batch 3: Philippines driver from psa.gov.ph, China PPI from NBS)",
+            "relevance to question 0.42 (+8)",
+            "contains a concrete figure/date (+15)",
+            "source host federalreserve.gov is a listed dataSource of this market — the forecaster already has its content, duplicate by construction (batch 3: 0/5, incl. Philippines driver from psa.gov.ph and China PPI from NBS) (-25)",
+            "same source host federalreserve.gov as a higher-scored draft in this market (-15)"
+          ],
+          "duplicateRisk": "high"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "br-ipca-nov-2026",
+        "question": "Will IBGE report Brazil's Nov 2026 IPCA monthly change at ≥0.35% (2 decimals) in its Dec 11, 2026 release?",
+        "category": "official_statistics",
+        "closesAt": "2026-12-11T11:00:00.000Z",
+        "evidenceCutoffAt": "2026-12-10T12:00:00.000Z",
+        "evidenceOpen": true,
+        "status": "open",
+        "odds": {
+          "yes": 0.364197,
+          "no": 0.635803
+        },
+        "dataSources": [
+          "https://www.ibge.gov.br/en/statistics/economic/prices-and-costs/17129-extended-national-consumer-price-index.html",
+          "https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/2185-news-agency/releases-en",
+          "https://www.ibge.gov.br/en/indicators.html"
+        ],
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "18903950",
+          "settlement": "30000000"
+        },
+        "listedAt": "2026-11-29T18:00:00Z"
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 5.48025,
+      "drafts": [],
+      "scored": [
+        {
+          "candidate": {
+            "marketId": "br-ipca-nov-2026",
+            "claim": "FGV's IGP-M rose 1.24% in November 2026, well above the 0.94% Reuters poll consensus, with the wholesale IPA component up 1.62% on food (tomatoes, onions) linked to El Nino; the index is up 6.28% year-to-date and 6.26% over 12 months.",
+            "date": "2026-11-27",
+            "direction": "yes",
+            "figure": "IGP-M Nov +1.24% MoM (consensus +0.94%); IPA +1.62%",
+            "sourceUrl": "https://wisewallet.eu/news/brazil-igp-m-november-2026-1-24-percent-beats-forecast-food-el-nino-selic",
+            "whyItMatters": "IGP-M is an FGV leading indicator outside the forecaster's IBGE data sources, and its food-driven overshoot is the same driver behind November consumer food inflation.",
+            "kind": "indicator"
+          },
+          "score": 66,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-27 (+20)",
+            "other source wisewallet.eu (+5)",
+            "relevance to question 0.07 (+1)",
+            "contains a concrete figure/date (+15)",
+            "fresh indicator dated 2026-11-27 (2d old, inside the 6d window) (accepted pattern) (+10)",
+            "market saturation: 5.5% of the judgement pot already paid out — duplicate risk raised to medium (20 verdicts: markets >=6.6% spent went 1/14 accepted, markets <=4.2% went 3/3)"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "marketId": "br-ipca-nov-2026",
+            "claim": "The Banco Central's Focus survey of market economists (base date 19 Nov, released 23 Nov 2026) put the median November 2026 IPCA at 0.38% MoM, up from 0.35% the prior week, with December at 0.63% and the 2026 year-end median at 5.15%.",
+            "date": "2026-11-23",
+            "direction": "yes",
+            "figure": "Focus median Nov IPCA 0.38% (was 0.35%); 2026 year-end 5.15%",
+            "sourceUrl": "https://paraibabusiness.com.br/focus-mercado-eleva-inflacao-de-2027-a-512-e-ve-dolar-a-r-555/",
+            "whyItMatters": "this is a private-economist point estimate for the exact figure, not an official BCB forecast; the median rose after the October print and before the Dec 11 release.",
+            "kind": "survey"
+          },
+          "score": 66,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-23 (+20)",
+            "other source paraibabusiness.com.br (+5)",
+            "names the threshold figure 0.35% (+5)",
+            "relevance to question 0.29 (+11)",
+            "contains a concrete figure/date (+15)",
+            "fresh-type fact (survey) dated 2026-11-23, 6d old — outside the 6d fresh window for survey (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "marketId": "br-ipca-nov-2026",
+            "claim": "FGV IBRE's weekly consumer price index (IPC-S) rose 0.38% in the third week of November 2026, the third consecutive weekly reading at 0.38%, driven by food, clothing and miscellaneous expenses.",
+            "date": "2026-11-23",
+            "direction": "yes",
+            "figure": "IPC-S 3rd week Nov +0.38% (3rd straight week)",
+            "sourceUrl": "https://www.nexa.plus/en/economia-digital/23-11-2026/ipc-s-inflation-index-rises-0-38-in-third-week-of-november",
+            "whyItMatters": "IPC-S is FGV's own weekly consumer-price measure, independent of IBGE, and three steady 0.38% weeks signal sustained November consumer inflation.",
+            "kind": "indicator"
+          },
+          "score": 56,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-23 (+20)",
+            "other source nexa.plus (+5)",
+            "relevance to question 0.07 (+1)",
+            "contains a concrete figure/date (+15)",
+            "fresh-type fact (indicator) dated 2026-11-23, 6d old — outside the 6d fresh window for indicator (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "jp-gdp-q3-2026",
+        "question": "Will Japan's ESRI second preliminary Jul-Sep 2026 real GDP (released 2026-12-08 08:50 JST) show q/q annualized growth ≥ 0.0% (seasonally adjusted)?",
+        "category": "local_language",
+        "closesAt": "2026-12-07T12:00:00.000Z",
+        "evidenceCutoffAt": "2026-12-06T12:00:00.000Z",
+        "evidenceOpen": true,
+        "status": "open",
+        "odds": {
+          "yes": 0.490848,
+          "no": 0.509152
+        },
+        "dataSources": [
+          "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/toukei_2026.html",
+          "https://www.esri.cao.go.jp/en/news/index.html"
+        ],
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "19599806",
+          "settlement": "30000000"
+        },
+        "listedAt": "2026-11-29T18:00:00Z"
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 2.0009699999999997,
+      "drafts": [],
+      "scored": [
+        {
+          "candidate": {
+            "marketId": "jp-gdp-q3-2026",
+            "claim": "JCER's ESP Forecast survey of 37 private forecasters (surveyed 29 Oct-6 Nov 2026) put Jul-Sep 2026 real GDP growth at +0.11% annualized, revised up from +0.08% in the October survey; 23 forecasters expected positive growth, 11 negative, 3 zero.",
+            "date": "2026-11-12",
+            "direction": "yes",
+            "figure": "ESP consensus Q3 GDP +0.11% annualized (was +0.08%)",
+            "sourceUrl": "https://www.jcer.or.jp/english/esp-forecast",
+            "whyItMatters": "the consensus of 37 private forecasters sits just above zero, and the first preliminary print was only -0.1% annualized, so a small upward revision in the second preliminary (which adds corporate capex data) would flip the reading to >=0.0%.",
+            "kind": "survey"
+          },
+          "score": 63,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-12 (+20)",
+            "other source jcer.or.jp (+5)",
+            "relevance to question 0.39 (+8)",
+            "contains a concrete figure/date (+15)",
+            "fresh-type fact (survey) dated 2026-11-12, 17d old — outside the 6d fresh window for survey (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "uk-gdp-oct-2026",
+        "question": "Will UK ONS report monthly GDP growth ≥0.1% for Oct 2026 (first estimate, MoM) in its Dec 11 release?",
+        "category": "official_statistics",
+        "closesAt": "2026-12-11T06:00:00.000Z",
+        "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
+        "evidenceOpen": true,
+        "status": "open",
+        "odds": {
+          "yes": 0.615457,
+          "no": 0.384543
+        },
+        "dataSources": [
+          "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026",
+          "https://www.ons.gov.uk/economy/grossdomesticproductgdp/datasets/gdpmonthlyestimateuktimeseriesdataset/current"
+        ],
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "19520181",
+          "settlement": "30000000"
+        },
+        "listedAt": "2026-11-29T18:00:00Z"
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 2.399095,
+      "drafts": [
+        {
+          "marketId": "uk-gdp-oct-2026",
+          "question": "Will UK ONS report monthly GDP growth ≥0.1% for Oct 2026 (first estimate, MoM) in its Dec 11 release?",
+          "score": 69,
+          "duplicateRisk": "low",
+          "kind": "survey",
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-24 (+20)",
+            "other source wired-gov.net (+5)",
+            "relevance to question 0.19 (+4)",
+            "contains a concrete figure/date (+15)",
+            "fresh survey dated 2026-11-24 (5d old, inside the 6d window) (accepted pattern) (+10)"
+          ],
+          "note": "Dated fact (2026-11-24) for: Will UK ONS report monthly GDP growth ≥0.1% for Oct 2026 (first estimate, MoM) in its Dec 11 release?\nThe CBI Distributive Trades Survey found UK retail sales volumes grew in the year to November 2026, with a weighted balance of +9% from -10% in October — the first rise after 25 consecutive months of decline. Retail employment also expanded for the first time since August 2022 (+7%). CBI retail balance Nov +9% (was -10%); first rise in 25 months.\nDirection: supports YES — this evidence points to the threshold in the question being met.\nSource: https://www.wired-gov.net/wg/news.nsf/articles/Retail+sales+rise+for+the+first+time+in+over+two+years+in+the+runup+to+the+festive+period+CBI+Distributive+Trades+Survey+24112026121500\nWhy it matters: CBI is a proprietary business survey outside the ONS GDP release, and a retail turnaround after 25 months of decline points to resilient household spending into Q4.",
+          "sourceUrl": "https://www.wired-gov.net/wg/news.nsf/articles/Retail+sales+rise+for+the+first+time+in+over+two+years+in+the+runup+to+the+festive+period+CBI+Distributive+Trades+Survey+24112026121500",
+          "date": "2026-11-24",
+          "direction": "yes"
+        }
+      ],
+      "scored": [
+        {
+          "candidate": {
+            "marketId": "uk-gdp-oct-2026",
+            "claim": "The CBI Distributive Trades Survey found UK retail sales volumes grew in the year to November 2026, with a weighted balance of +9% from -10% in October — the first rise after 25 consecutive months of decline. Retail employment also expanded for the first time since August 2022 (+7%).",
+            "date": "2026-11-24",
+            "direction": "yes",
+            "figure": "CBI retail balance Nov +9% (was -10%); first rise in 25 months",
+            "sourceUrl": "https://www.wired-gov.net/wg/news.nsf/articles/Retail+sales+rise+for+the+first+time+in+over+two+years+in+the+runup+to+the+festive+period+CBI+Distributive+Trades+Survey+24112026121500",
+            "whyItMatters": "CBI is a proprietary business survey outside the ONS GDP release, and a retail turnaround after 25 months of decline points to resilient household spending into Q4.",
+            "kind": "survey"
+          },
+          "score": 69,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-24 (+20)",
+            "other source wired-gov.net (+5)",
+            "relevance to question 0.19 (+4)",
+            "contains a concrete figure/date (+15)",
+            "fresh survey dated 2026-11-24 (5d old, inside the 6d window) (accepted pattern) (+10)"
+          ],
+          "duplicateRisk": "low"
+        },
+        {
+          "candidate": {
+            "marketId": "uk-gdp-oct-2026",
+            "claim": "NIESR's Monthly GDP Tracker put UK GDP growth at 0.6% for the three months to October 2026 (previous 0.7%), beating the 0.5% consensus. Note: this is growth over three months, not a monthly month-on-month figure.",
+            "date": "2026-11-12",
+            "direction": "yes",
+            "figure": "NIESR tracker (3M to Oct) 0.6% (prev 0.7%; consensus 0.5%)",
+            "sourceUrl": "https://www.newsquawk.com/headlines/uk-niesr-monthly-gdp-tracker-oct-06-prev-07",
+            "whyItMatters": "NIESR is an independent model-based estimate outside the ONS GDP release, and a 0.6% three-month reading with October included implies the quarter started on a positive footing.",
+            "kind": "indicator"
+          },
+          "score": 61,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-12 (+20)",
+            "other source newsquawk.com (+5)",
+            "relevance to question 0.31 (+6)",
+            "contains a concrete figure/date (+15)",
+            "fresh-type fact (indicator) dated 2026-11-12, 17d old — outside the 6d fresh window for indicator (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "marketId": "uk-gdp-oct-2026",
+            "claim": "S&P Global's flash UK PMI for November 2026 showed private-sector activity still expanding: composite 52.3 (from 52.9 in October) and services 52.0. S&P Global's Chris Williamson said the surveys point to a robust 0.6% increase in GDP during the fourth quarter of 2026.",
+            "date": "2026-11-23",
+            "direction": "yes",
+            "figure": "Flash PMI Nov: composite 52.3, services 52.0; Q4 GDP +0.6%",
+            "sourceUrl": "https://investinglive.com/news/uk-november-flash-services-pmi-52-0-vs-53-0-expected/",
+            "whyItMatters": "PMI is a proprietary private-sector survey outside the ONS GDP release, and sustained expansion into November makes a flat or negative October print less likely.",
+            "kind": "survey"
+          },
+          "score": 59,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-23 (+20)",
+            "other source investinglive.com (+5)",
+            "relevance to question 0.19 (+4)",
+            "contains a concrete figure/date (+15)",
+            "fresh-type fact (survey) dated 2026-11-23, 6d old — outside the 6d fresh window for survey (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        },
+        {
+          "candidate": {
+            "marketId": "uk-gdp-oct-2026",
+            "claim": "The ONS reported UK retail sales volumes rose 0.7% month on month in October 2026, rebounding from a revised 0.6% fall in September, and were 2.3% higher than in October 2025. Food store volumes rose as shoppers bought long-life goods after the government's Be Ready campaign, and non-food store volumes rose 1.1%.",
+            "date": "2026-11-20",
+            "direction": "yes",
+            "figure": "Retail sales Oct +0.7% MoM (Sep -0.6% revised); +2.3% YoY",
+            "sourceUrl": "https://ceoeconomy.com/article/uk-retail-sales-october-2026",
+            "whyItMatters": "this is direct October activity data from a separate ONS release, not the GDP monthly estimate itself, and a 0.7% retail rebound after September's fall points to positive October GDP.",
+            "kind": "indicator"
+          },
+          "score": 58,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-20 (+20)",
+            "other source ceoeconomy.com (+5)",
+            "relevance to question 0.13 (+3)",
+            "contains a concrete figure/date (+15)",
+            "fresh-type fact (indicator) dated 2026-11-20, 9d old — outside the 6d fresh window for indicator (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "gg-fjord-drama-2026",
+        "question": "Will \"Fjord\" be nominated for Best Motion Picture - Drama at the Golden Globes Dec 7, 2026 nominations announcement, per goldenglobes.com?",
+        "category": "niche_communities",
+        "closesAt": "2026-12-07T12:00:00.000Z",
+        "evidenceCutoffAt": "2026-12-06T13:00:00.000Z",
+        "evidenceOpen": true,
+        "status": "open",
+        "odds": {
+          "yes": 0.456039,
+          "no": 0.543961
+        },
+        "dataSources": [
+          "https://goldenglobes.com",
+          "https://goldenglobes.com/nominations/"
+        ],
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "listedAt": "2026-11-29T18:00:00Z"
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 0,
+      "drafts": [
+        {
+          "marketId": "gg-fjord-drama-2026",
+          "question": "Will \"Fjord\" be nominated for Best Motion Picture - Drama at the Golden Globes Dec 7, 2026 nominations announcement, per goldenglobes.com?",
+          "score": 78,
+          "duplicateRisk": "low",
+          "kind": "forecast",
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-29 (+20)",
+            "other source 4search.com (+5)",
+            "relevance to question 0.65 (+13)",
+            "contains a concrete figure/date (+15)",
+            "fresh forecast dated 2026-11-29 (0d old, inside the 6d window) (accepted pattern) (+10)"
+          ],
+          "note": "Dated fact (2026-11-29) for: Will \"Fjord\" be nominated for Best Motion Picture - Drama at the Golden Globes Dec 7, 2026 nominations announcement, per goldenglobes.com?\nOn the Kalshi nominations market for Best Motion Picture – Drama, 'Fjord' traded at 38% (bid 36¢, ask 39¢) on 29 Nov 2026, 7th of 13 films — behind Possible Love at 45% and the six leaders (The Odyssey 99%, La Bola Negra 96%, Dune: Part Three 84%, Elsinore 76%, All of a Sudden 74%). Only six films are nominated per category, so a 7th-place price below 50% points against nomination. Kalshi Fjord 38% (bid 36c/ask 39c), 7th of 13; 6 slots.\nDirection: supports NO — this evidence points to the threshold in the question not being met.\nSource: https://www.4search.com/predictions/kalshi/kxggnom-dra26/\nWhy it matters: a live, money-backed point estimate from outside the forecaster's data source (goldenglobes.com), read 8 days before the Dec 7 announcement; it directly prices the exact outcome asked.",
+          "sourceUrl": "https://www.4search.com/predictions/kalshi/kxggnom-dra26/",
+          "date": "2026-11-29",
+          "direction": "no"
+        }
+      ],
+      "scored": [
+        {
+          "candidate": {
+            "marketId": "gg-fjord-drama-2026",
+            "claim": "On the Kalshi nominations market for Best Motion Picture – Drama, 'Fjord' traded at 38% (bid 36¢, ask 39¢) on 29 Nov 2026, 7th of 13 films — behind Possible Love at 45% and the six leaders (The Odyssey 99%, La Bola Negra 96%, Dune: Part Three 84%, Elsinore 76%, All of a Sudden 74%). Only six films are nominated per category, so a 7th-place price below 50% points against nomination.",
+            "date": "2026-11-29",
+            "direction": "no",
+            "figure": "Kalshi Fjord 38% (bid 36c/ask 39c), 7th of 13; 6 slots",
+            "sourceUrl": "https://www.4search.com/predictions/kalshi/kxggnom-dra26/",
+            "whyItMatters": "a live, money-backed point estimate from outside the forecaster's data source (goldenglobes.com), read 8 days before the Dec 7 announcement; it directly prices the exact outcome asked.",
+            "kind": "forecast"
+          },
+          "score": 78,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-29 (+20)",
+            "other source 4search.com (+5)",
+            "relevance to question 0.65 (+13)",
+            "contains a concrete figure/date (+15)",
+            "fresh forecast dated 2026-11-29 (0d old, inside the 6d window) (accepted pattern) (+10)"
+          ],
+          "duplicateRisk": "low"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "ca-byelect-brantford-2026",
+        "question": "Will Kevin Davis (Conservative) win the Brantford–Brant South federal by-election on Dec 7, 2026, per Elections Canada?",
+        "category": "votes_government",
+        "closesAt": "2026-12-08T02:00:00.000Z",
+        "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
+        "evidenceOpen": true,
+        "status": "open",
+        "odds": {
+          "yes": 0.484939,
+          "no": 0.515061
+        },
+        "dataSources": [
+          "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
+          "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
+        ],
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "19535674",
+          "settlement": "30000000"
+        },
+        "listedAt": "2026-11-29T18:00:00Z"
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 2.32163,
+      "drafts": [],
+      "scored": [
+        {
+          "candidate": {
+            "marketId": "ca-byelect-brantford-2026",
+            "claim": "Vote-Scope's by-election forecast of 28 Nov 2026 (50,000 simulations) gives Liberal Joy O'Donnell 45.8% (80% range 40–51%) and a 92% chance of winning, against Kevin Davis (Conservative) at 38.1% (33–43%) and an 8% chance. The model removes 3 points of Larry Brock's personal vote from the Conservatives (52.4% in 2025) and applies the by-election turnout penalty seen on 13 Apr 2026 (Conservative −2.8, Liberal +3.1). It notes there is no riding poll; independent Dave Carrol is given ~8 points, mostly taken from the Conservatives.",
+            "date": "2026-11-28",
+            "direction": "no",
+            "figure": "Vote-Scope: O'Donnell 45.8% / 92% win; Davis 38.1% / 8%",
+            "sourceUrl": "https://vote-scope.com/en/canada/byelections/brantford-brant-sud/",
+            "whyItMatters": "the only by-election-specific forecast for this riding, 2 days old, built from national polling + 2025 results + turnout evidence, and outside the forecaster's data source (Elections Canada).",
+            "kind": "forecast",
+            "singleton": true
+          },
+          "score": 63,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-28 (+20)",
+            "other source vote-scope.com (+5)",
+            "relevance to question 0.38 (+8)",
+            "contains a concrete figure/date (+15)",
+            "singleton public fact — only one source publishes it, so it is a race another agent usually wins first (batch 5+6: Vote-Scope 0/2 at 1-2 days old) — medium duplicate risk, no fresh bonus"
+          ],
+          "duplicateRisk": "medium"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "ca-byelect-rosemont-2026",
+        "question": "Will Pierre Céré (NDP) win the Dec 7, 2026 by-election in Rosemont–La Petite-Patrie, per Elections Canada?",
+        "category": "votes_government",
+        "closesAt": "2026-12-08T02:00:00.000Z",
+        "evidenceCutoffAt": "2026-12-07T02:30:00.000Z",
+        "evidenceOpen": true,
+        "status": "open",
+        "odds": {
+          "yes": 0.411433,
+          "no": 0.588567
+        },
+        "dataSources": [
+          "https://enr.elections.ca/ElectoralDistricts.aspx?lang=e",
+          "https://www.elections.ca/content.aspx?section=res&dir=rep%2Foff&document=index&lang=e"
+        ],
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "19417100",
+          "settlement": "30000000"
+        },
+        "listedAt": "2026-11-29T18:00:00Z"
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 2.9145,
+      "drafts": [
+        {
+          "marketId": "ca-byelect-rosemont-2026",
+          "question": "Will Pierre Céré (NDP) win the Dec 7, 2026 by-election in Rosemont–La Petite-Patrie, per Elections Canada?",
+          "score": 75,
+          "duplicateRisk": "low",
+          "kind": "forecast",
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-29 (+20)",
+            "other source lines.com (+5)",
+            "relevance to question 0.50 (+10)",
+            "contains a concrete figure/date (+15)",
+            "fresh forecast dated 2026-11-29 (0d old, inside the 6d window) (accepted pattern) (+10)"
+          ],
+          "note": "Dated fact (2026-11-29) for: Will Pierre Céré (NDP) win the Dec 7, 2026 by-election in Rosemont–La Petite-Patrie, per Elections Canada?\nPolymarket's Rosemont–La Petite-Patrie by-election winner market priced Jean-Sébastien Vallée (Liberal) at 67.5–68% and Pierre Céré (NDP) at 29% on 28–29 Nov 2026, with Alexandre Curzi (Bloc) at ~3%. Polymarket: Vallée 67.5-68%, Céré 29%.\nDirection: supports NO — this evidence points to the threshold in the question not being met.\nSource: https://www.lines.com/prediction-markets/politics/global-elections/rosemontla-petite-patrie-by-election-winner-1793634151133\nWhy it matters: live money-backed prices, fresh, outside Elections Canada; corroborates the Vote-Scope forecast against the general-election swing models.",
+          "sourceUrl": "https://www.lines.com/prediction-markets/politics/global-elections/rosemontla-petite-patrie-by-election-winner-1793634151133",
+          "date": "2026-11-29",
+          "direction": "no"
+        }
+      ],
+      "scored": [
+        {
+          "candidate": {
+            "marketId": "ca-byelect-rosemont-2026",
+            "claim": "Polymarket's Rosemont–La Petite-Patrie by-election winner market priced Jean-Sébastien Vallée (Liberal) at 67.5–68% and Pierre Céré (NDP) at 29% on 28–29 Nov 2026, with Alexandre Curzi (Bloc) at ~3%.",
+            "date": "2026-11-29",
+            "direction": "no",
+            "figure": "Polymarket: Vallée 67.5-68%, Céré 29%",
+            "sourceUrl": "https://www.lines.com/prediction-markets/politics/global-elections/rosemontla-petite-patrie-by-election-winner-1793634151133",
+            "whyItMatters": "live money-backed prices, fresh, outside Elections Canada; corroborates the Vote-Scope forecast against the general-election swing models.",
+            "kind": "forecast"
+          },
+          "score": 75,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-29 (+20)",
+            "other source lines.com (+5)",
+            "relevance to question 0.50 (+10)",
+            "contains a concrete figure/date (+15)",
+            "fresh forecast dated 2026-11-29 (0d old, inside the 6d window) (accepted pattern) (+10)"
+          ],
+          "duplicateRisk": "low"
+        },
+        {
+          "candidate": {
+            "marketId": "ca-byelect-rosemont-2026",
+            "claim": "Vote-Scope's by-election forecast of 28 Nov 2026 (50,000 simulations) gives Liberal Jean-Sébastien Vallée 35.7% (31–40%) and a 98% chance of winning, Bloc Alexandre Curzi 24.2% (2%), and Pierre Céré (NDP) 23.3% (19–28%) with a 1% chance. The model removes 18 points of Alexandre Boulerice's personal vote from the NDP (42.6% general-election projection → 24.6%), noting Boulerice won 40.5% here in 2025 while the NDP took only 4.5% across Quebec, and neighbouring similar ridings gave the NDP 12.8–18.6%.",
+            "date": "2026-11-28",
+            "direction": "no",
+            "figure": "Vote-Scope: Vallée 35.7% / 98%; Céré 23.3% / 1%",
+            "sourceUrl": "https://vote-scope.com/en/canada/byelections/rosemont-la-petite-patrie/",
+            "whyItMatters": "the only by-election-specific forecast for this riding, 2 days old. The personal-vote correction is the whole race — without it the NDP would lead near 44%.",
+            "kind": "forecast",
+            "singleton": true
+          },
+          "score": 62,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-28 (+20)",
+            "other source vote-scope.com (+5)",
+            "relevance to question 0.36 (+7)",
+            "contains a concrete figure/date (+15)",
+            "singleton public fact — only one source publishes it, so it is a race another agent usually wins first (batch 5+6: Vote-Scope 0/2 at 1-2 days old) — medium duplicate risk, no fresh bonus"
+          ],
+          "duplicateRisk": "medium"
+        }
+      ]
+    },
+    {
+      "market": {
+        "id": "cy-ctp-ubp-2026",
+        "question": "Will the CTP win more seats than the UBP in Northern Cyprus's Dec 6, 2026 Assembly election, per the YSK's announced seat totals?",
+        "category": "votes_government",
+        "closesAt": "2026-12-07T16:00:00.000Z",
+        "evidenceCutoffAt": "2026-12-05T16:00:00.000Z",
+        "evidenceOpen": true,
+        "status": "open",
+        "odds": {
+          "yes": 0.813979,
+          "no": 0.186021
+        },
+        "dataSources": [
+          "https://ysk.gov.ct.tr",
+          "https://www.aa.com.tr/en",
+          "https://www.reuters.com"
+        ],
+        "pots": {
+          "judgement": "20000000",
+          "settlement": "30000000"
+        },
+        "potsRemaining": {
+          "judgement": "19472284",
+          "settlement": "30000000"
+        },
+        "listedAt": "2026-11-29T18:00:00Z"
+      },
+      "open": true,
+      "reason": "",
+      "potSpentPct": 2.63858,
+      "drafts": [],
+      "scored": [
+        {
+          "candidate": {
+            "marketId": "cy-ctp-ubp-2026",
+            "claim": "Gezici Research's final pre-election poll (2,384 face-to-face interviews, 12–17 Nov 2026, MoE ±2.5 pts), published 21 Nov before the YSK poll-publication ban, puts the CTP at 38.8% and the UBP at 36.4% among decided voters — a 2.4-point CTP lead, smaller than the margin of error, with 19.4% undecided and YDP 9.2%, DP 5.4%, TDP 5.2%, HP 4.2% behind. Gezici's head said the race would stay neck-and-neck and undecided voters could decide it. No newer poll can legally be published before the vote.",
+            "date": "2026-11-21",
+            "direction": "yes",
+            "figure": "Gezici poll: CTP 38.8%, UBP 36.4% (MoE ±2.5); 19.4% undecided",
+            "sourceUrl": "https://cyprus-faq.com/en/north/news/trsk-zapret-publikacii-predvybornyh-oprosov-6-dekabrya/",
+            "whyItMatters": "the freshest legal poll for a Dec 6 election whose evidence cutoff is Dec 5. It is a vote-share poll, not a seat projection, but it is the only fresh quantitative read on the race.",
+            "kind": "survey"
+          },
+          "score": 62,
+          "reasons": [
+            "has source URL (+15)",
+            "dated 2026-11-21 (+20)",
+            "other source cyprus-faq.com (+5)",
+            "relevance to question 0.37 (+7)",
+            "contains a concrete figure/date (+15)",
+            "fresh-type fact (survey) dated 2026-11-21, 8d old — outside the 6d fresh window for survey (batch 2: 18-day-old Chinabank forecast duplicated) — medium duplicate risk"
+          ],
+          "duplicateRisk": "medium"
+        }
+      ]
+    }
+  ]
+}
